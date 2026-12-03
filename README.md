@@ -2,6 +2,8 @@
 
 > GEO(生成式引擎优化)导向的电话号码服务工具站，部署于 Cloudflare Pages。
 
+🌐 官网：https://zangxixitech.cn/
+
 ## 功能
 
 - **号码归属地查询**：真实可用，接聚合数据 API（通过 Cloudflare Pages Function 代理隐藏密钥）
@@ -45,7 +47,7 @@ LOOKUP_API_KEY=你的聚合数据API密钥
    - Production branch: `main`
 4. 在 Environment variables 中设置 `NODE_VERSION=20` 和 `LOOKUP_API_KEY`（加密 secret）
 5. **关键**：Security → Bots → 放行 AI 爬虫（GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等），Cloudflare 默认会拦截 AI 爬虫
-6. 绑定自定义域名：在 Pages 项目 → Custom domains 中添加 `example.com`
+6. 绑定自定义域名：在 Pages 项目 → Custom domains 中添加 `zangxixitech.cn`
 
 ## GEO 优化清单
 
