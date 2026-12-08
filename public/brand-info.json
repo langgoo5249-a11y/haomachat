@@ -39,7 +39,7 @@
   "services": [
     {
       "name": "号码标记清除",
-      "description": "手机号与座机号标记清除,授权合作方服务+信通院+Truecaller三渠道",
+      "description": "手机号与座机号标记清除,申诉指引+信通院+Truecaller三渠道",
       "url": "https://zangxixitech.cn/tools/marking-clear/",
       "free": true
     },
