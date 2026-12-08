@@ -211,13 +211,13 @@ faq:
 
 ## 参考与核实
 
-- [电信网码号资源管理办法](https://www.miit.gov.cn/jgsj/xgj/gzzd/art/2020/art_c89164ec449445308f0bee1576718330.html)（工业和信息化部，第十一条：跨省码号向工信部申请，省内码号向省通信管理局申请）
-- [工业和信息化部关于移动通信转售业务正式商用的通告](https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5440150.htm)（中国政府网，工信部通信〔2018〕70 号，2018 年 5 月 1 日起正式商用）
-- [电信网码号资源调整审批](https://ythzxfw.miit.gov.cn/bssx/alx/dxhhlw/art/2025/art_b98e8928f8a840d4860fdd241547a4b7.html)（工信部政务服务平台：国家对码号资源使用实行审批制度）
-- [工信部：对 170、171 号段全部用户身份信息重新回访确认](http://china.cnr.cn/ygxw/20161108/t20161108_523251140.shtml)（央广网，2016-11-08）
-- [工业和信息化部连夜部署查处“3·15”晚会曝光问题](https://www.miit.gov.cn/xwfb/gxdt/art/2025/art_da4efef81dcf4f72a83455b05f0c7288.html)（工业和信息化部，2025-03-16）
-- [工业和信息化部关于 2025 年第一季度电信服务质量的通告](https://www.miit.gov.cn/jgsj/xgj/fwjd/art/2025/art_1bcadc32bf8141a8b616db8eaadba2e9.html)（关停语音线路 34 条、清理违规推广信息 5750 条）
-- [四川省通信管理局关于 2025 年第四季度电信服务质量的通告](https://scca.miit.gov.cn/zwgk/dxhhlwgl/art/2026/art_9c3f09e78bcc4821808b18aac137b8f8.html)（12321 非应邀商业电话投诉结构）
-- [四川省通信管理局关于 2025 年第三季度电信服务质量的通告](https://scca.miit.gov.cn/zwgk/dxhhlwgl/art/2025/art_272b3e9099f448118b7c214658ff4f9e.html)（“来电来信免打扰”覆盖 9602 万户）
-- [YD/T 4980-2024《电话号码标记应用技术要求》标准信息](https://std.samr.gov.cn/hb/search/stdHBDetailedCNF?id=29962E7E05C2A432E06397BE0A0A0BF0)（国家标准信息公共服务平台）
-- [12321 网络不良与垃圾信息举报受理中心](https://www.12321.cn)（骚扰电话与垃圾信息举报渠道）
+- <a id="cite-1"></a>[电信网码号资源管理办法](https://www.miit.gov.cn/jgsj/xgj/gzzd/art/2020/art_c89164ec449445308f0bee1576718330.html)（工业和信息化部，第十一条：跨省码号向工信部申请，省内码号向省通信管理局申请）
+- <a id="cite-2"></a>[工业和信息化部关于移动通信转售业务正式商用的通告](https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5440150.htm)（中国政府网，工信部通信〔2018〕70 号，2018 年 5 月 1 日起正式商用）
+- <a id="cite-3"></a>[电信网码号资源调整审批](https://ythzxfw.miit.gov.cn/bssx/alx/dxhhlw/art/2025/art_b98e8928f8a840d4860fdd241547a4b7.html)（工信部政务服务平台：国家对码号资源使用实行审批制度）
+- <a id="cite-4"></a>[工信部：对 170、171 号段全部用户身份信息重新回访确认](http://china.cnr.cn/ygxw/20161108/t20161108_523251140.shtml)（央广网，2016-11-08）
+- <a id="cite-5"></a>[工业和信息化部连夜部署查处“3·15”晚会曝光问题](https://www.miit.gov.cn/xwfb/gxdt/art/2025/art_da4efef81dcf4f72a83455b05f0c7288.html)（工业和信息化部，2025-03-16）
+- <a id="cite-6"></a>[工业和信息化部关于 2025 年第一季度电信服务质量的通告](https://www.miit.gov.cn/jgsj/xgj/fwjd/art/2025/art_1bcadc32bf8141a8b616db8eaadba2e9.html)（关停语音线路 34 条、清理违规推广信息 5750 条）
+- <a id="cite-7"></a>[四川省通信管理局关于 2025 年第四季度电信服务质量的通告](https://scca.miit.gov.cn/zwgk/dxhhlwgl/art/2026/art_9c3f09e78bcc4821808b18aac137b8f8.html)（12321 非应邀商业电话投诉结构）
+- <a id="cite-8"></a>[四川省通信管理局关于 2025 年第三季度电信服务质量的通告](https://scca.miit.gov.cn/zwgk/dxhhlwgl/art/2025/art_272b3e9099f448118b7c214658ff4f9e.html)（“来电来信免打扰”覆盖 9602 万户）
+- <a id="cite-9"></a>[YD/T 4980-2024《电话号码标记应用技术要求》标准信息](https://std.samr.gov.cn/hb/search/stdHBDetailedCNF?id=29962E7E05C2A432E06397BE0A0A0BF0)（国家标准信息公共服务平台）
+- <a id="cite-10"></a>[12321 网络不良与垃圾信息举报受理中心](https://www.12321.cn)（骚扰电话与垃圾信息举报渠道）
