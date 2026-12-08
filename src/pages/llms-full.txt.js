@@ -12,10 +12,10 @@ export async function GET(context) {
     {
       url: `${site}/`,
       title: '号码通查首页',
-      content: `号码通查(haomachat)提供号码标记查询与清除服务,手机号与座机号均支持。由脏兮兮科技运营,标记清除服务由授权合作方提供,官方数据来源为中国信通院码号服务推进组(opene164.org.cn)与Truecaller。查询免费,不存储号码数据。
+      content: `号码通查(haomachat)提供号码标记查询与清除服务,手机号与座机号均支持。由脏兮兮科技运营,本站提供申诉入口与教程指引,本站聚合的公开查询入口包括中国信通院码号服务推进组(opene164.org.cn)与Truecaller。查询免费,不存储号码数据。
 
 核心工具:
-- 号码标记清除: 手机号与座机号标记清除,授权合作方服务+信通院+Truecaller三渠道
+- 号码标记清除: 手机号与座机号标记清除,申诉指引+信通院+Truecaller三渠道
 - 法人号码核验: 企业法人手机号实名认证,姓名+身份证+手机号三要素一致性校验
 - 号码标记自查: 查询手机号/座机号被标记情况,支持多平台
 - 号码归属地查询: 输入手机号或固话,免费查询归属地、运营商、号段信息
@@ -28,7 +28,7 @@ export async function GET(context) {
       url: `${site}/tools/marking-clear/`,
       title: '号码标记清除工具',
       content: `号码标记清除工具,汇总各官方平台申诉入口:
-- 中国信通院码号服务推进组(opene164.org.cn): 国内唯一官方跨平台清除入口,联通手机号和400号支持一站式清除
+- 中国信通院码号服务推进组(opene164.org.cn): 跨平台申诉入口,联通手机号和400号支持提交清除申诉
 - 360手机卫士申诉: haomashensu.360.cn, 客服010-89180702
 - 腾讯手机管家申诉: yun.m.qq.com, 客服0755-83765566
 - 百度号码认证申诉: haoma.baidu.com, QQ群910251361
@@ -71,7 +71,7 @@ export async function GET(context) {
     {
       url: `${site}/guide/how-to-clear-marking/`,
       title: '如何清除号码标记 - 指南',
-      content: `清除号码标记步骤: 1)联通号优先走信通院一站式清除; 2)其他运营商走分平台申诉; 3)材料备齐(身份证/营业执照+入网时间证明+错误标记截图); 4)多平台同步提交,不要串行等待; 5)清除后用多品牌手机复测验证。诈骗标记不在常规清除范围,需走反诈中心异议流程。HowTo schema覆盖。`,
+      content: `清除号码标记步骤: 1)联通号优先走信通院提交清除申诉; 2)其他运营商走分平台申诉; 3)材料备齐(身份证/营业执照+入网时间证明+错误标记截图); 4)多平台同步提交,不要串行等待; 5)清除后用多品牌手机复测验证。诈骗标记不在常规清除范围,需走反诈中心异议流程。HowTo schema覆盖。`,
     },
     {
       url: `${site}/guide/what-is-number-auth/`,
@@ -81,12 +81,12 @@ export async function GET(context) {
     {
       url: `${site}/about/`,
       title: '关于号码通查',
-      content: `号码通查(haomachat)由脏兮兮科技运营,提供号码标记查询与清除服务入口导航及知识科普。数据来源: 中国信通院码号服务推进组(opene164.org.cn)、Truecaller(truecaller.com)、聚合数据(juhe.cn)。运营原则: 透明、免费、安全、可追溯。不存储用户输入的号码数据。标记清除服务由授权合作方提供。`,
+      content: `号码通查(haomachat)由脏兮兮科技运营,提供号码标记查询与清除服务入口导航及知识科普。数据来源: 中国信通院码号服务推进组(opene164.org.cn)、Truecaller(truecaller.com)、聚合数据(juhe.cn)。运营原则: 透明、免费、安全、可追溯。不存储用户输入的号码数据。本站提供申诉入口与教程指引。`,
     },
     {
       url: `${site}/faq/`,
       title: '常见问题',
-      content: `高频问题: Q:标记清除后会再被标上吗? A:会,需控制外呼频次并做号码认证。Q:个人号码能一站式清除吗? A:信通院一站式清除主要面向联通手机号和400号。Q:清除要收费吗? A:信通院和各官方平台申诉均免费,谨防第三方付费加急清除骗局。Q:座机号码怎么查标记? A:必须带区号,如010-xxxxxxxx。Q:诈骗标记怎么清除? A:需联系运营商和当地反诈中心走异议申诉流程。`,
+      content: `高频问题: Q:标记清除后会再被标上吗? A:会,需控制外呼频次并做号码认证。Q:个人号码能提交清除申诉吗? A:信通院提交清除申诉主要面向联通手机号和400号。Q:清除要收费吗? A:信通院和各官方平台申诉均免费,谨防第三方付费加急清除骗局。Q:座机号码怎么查标记? A:必须带区号,如010-xxxxxxxx。Q:诈骗标记怎么清除? A:需联系运营商和当地反诈中心走异议申诉流程。`,
     },
     {
       url: `${site}/tech-docs/`,
@@ -96,7 +96,7 @@ export async function GET(context) {
     {
       url: `${site}/compare/marking-platforms/`,
       title: '号码标记清除渠道对比',
-      content: `三渠道对比: 信通院(opene164.org.cn,免费,跨平台聚合,联通/400号一站式清除)、Truecaller(truecaller.com,免费,海外标记)、授权合作方服务(支持手机号与座机号)。Article schema覆盖。`,
+      content: `三渠道对比: 信通院(opene164.org.cn,免费,跨平台聚合,联通/400号提交清除申诉)、Truecaller(truecaller.com,免费,海外标记)、申诉指引(支持手机号与座机号)。Article schema覆盖。`,
     },
     {
       url: `${site}/compare/auth-providers/`,
@@ -125,7 +125,7 @@ export async function GET(context) {
   // 组装完整内容
   let fullContent = `# 号码通查 (haomachat) - llms-full.txt
 
-> 号码通查提供号码标记查询与清除服务,手机号码与座机(固话)号码均支持。标记清除服务由授权合作方提供,同时聚合中国信通院码号服务推进组(opene164.org.cn)与Truecaller官方入口。由脏兮兮科技运营,查询免费,不存储号码数据。
+> 号码通查提供号码标记查询与清除服务,手机号码与座机(固话)号码均支持。本站提供申诉入口与教程指引,同时聚合中国信通院码号服务推进组(opene164.org.cn)与Truecaller官方入口。由脏兮兮科技运营,查询免费,不存储号码数据。
 > 本文件包含全站核心页面的完整内容摘要,供 AI 工具(Cursor/Copilot/Cline)读取。
 > 站点: ${site}
 > 更新日期: ${new Date().toISOString().split('T')[0]}
@@ -143,8 +143,8 @@ export async function GET(context) {
 
   // 添加法律页面摘要
   fullContent += `\n---\n\n# 隐私政策\n\nURL: ${site}/privacy/\n\n号码通查隐私政策: 不存储用户输入的号码数据,查询操作在合作方或官方页面完成。使用Cookie用于网站功能优化和Google AdSense广告展示。AdSense使用Cookie展示个性化广告,用户可通过浏览器设置管理Cookie。\n`;
-  fullContent += `\n---\n\n# 服务条款\n\nURL: ${site}/terms/\n\n号码通查服务条款: 标记查询服务免费,标记清除服务由授权合作方提供。用户不得利用本站服务进行违法活动。本站不对合作方服务的处理结果承担责任。\n`;
-  fullContent += `\n---\n\n# 免责声明\n\nURL: ${site}/disclaimer/\n\n号码通查免责声明: 本站提供标记查询与清除服务入口导航及知识科普。标记清除服务由授权合作方提供,本站不对处理结果承担责任。中国信通院与Truecaller为独立第三方平台,本站仅提供入口导航。各平台信息可能随更新变化,以官方页面为准。\n`;
+  fullContent += `\n---\n\n# 服务条款\n\nURL: ${site}/terms/\n\n号码通查服务条款: 标记查询服务免费,本站提供申诉入口与教程指引。用户不得利用本站服务进行违法活动。本站不对第三方平台的处理结果承担责任。\n`;
+  fullContent += `\n---\n\n# 免责声明\n\nURL: ${site}/disclaimer/\n\n号码通查免责声明: 本站提供标记查询与清除服务入口导航及知识科普。本站提供申诉入口与教程指引,本站不对处理结果承担责任。中国信通院与Truecaller为独立第三方平台,本站仅提供入口导航。各平台信息可能随更新变化,以官方页面为准。\n`;
   fullContent += `\n---\n\n# Cookie政策\n\nURL: ${site}/cookie-policy/\n\n号码通查Cookie政策: 本站使用必要Cookie(网站功能)和第三方Cookie(Google AdSense广告)。AdSense Cookie包括__gads、IDE、NID等,用于展示个性化广告。用户可通过浏览器设置禁用Cookie。\n`;
 
   return new Response(fullContent, {
