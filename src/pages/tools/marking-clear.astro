@@ -61,7 +61,7 @@ const howToSchema = {
     {
       '@type': 'HowToStep',
       name: '步骤二: 到中国信通院码号服务推进组清除',
-      text: '访问 opene164.org.cn,这是国内唯一官方跨平台号码标记清除入口。支持手机号与座机号查询;中国联通手机号可一站式清除误标记。',
+      text: '访问 opene164.org.cn,这是跨平台号码标记清除入口。支持手机号与座机号查询;中国联通手机号可在该平台提交清除申诉。',
       url: 'https://www.opene164.org.cn',
     },
     {
@@ -109,7 +109,7 @@ const faqs = [
   },
   {
     q: '号码被标记骚扰电话怎么解除？',
-    a: '一共三步。第一步先用本站标记清除入口提交申诉,支持手机号与座机号;第二步到中国信通院码号服务推进组(opene164.org.cn)做官方跨平台申诉,中国联通手机号可一站式清除;如该入口打不开，先到 360、腾讯、百度、华为等平台分别申诉;第三步,若号码有海外标记,再到 Truecaller 取消收录。三部完成后回到标记自查页复查确认。',
+    a: '一共三步。第一步先用本站标记清除入口提交申诉,支持手机号与座机号;第二步到中国信通院码号服务推进组(opene164.org.cn)做官方跨平台申诉,中国联通手机号可在该平台提交申诉;如该入口打不开，先到 360、腾讯、百度、华为等平台分别申诉;第三步,若号码有海外标记,再到 Truecaller 取消收录。三部完成后回到标记自查页复查确认。',
   },
   {
     q: '号码标记清除收费吗？需要提交什么材料？',
@@ -164,7 +164,7 @@ const scenarios = [
 ];
 
 const comparisonRows = [
-  { dim: '需要几个申诉入口', old: '360/腾讯/百度/华为等 6+ 平台逐个申诉', ours: '1 个入口 + 信通院官方跨平台申诉' },
+  { dim: '需要几个申诉入口', old: '360/腾讯/百度/华为等 6+ 平台逐个申诉', ours: '1 个入口 + 信通院跨平台申诉' },
   { dim: '材料准备', old: '各平台要求不同,同一套材料反复提交', ours: '按清单一次备齐,后续复用' },
   { dim: '处理周期', old: '逐个平台排队,整体周期更长', ours: '官方渠道 1-3 个工作日' },
   { dim: '被驳回之后', old: '需自己判断原因再试一次', ours: '提供六大平台驳回原因对照与二次申诉指引' },
@@ -181,7 +181,7 @@ const comparisonRows = [
   <!-- AI 摘要: 前150字结论前置 -->
   <h1 class="text-3xl font-bold text-slate-800 mb-3">号码标记清除 — 手机号 / 座机号均可处理</h1>
   <p class="text-slate-600 mb-6 leading-relaxed">
-    号码标记清除是指解除手机号码或座机(固话)号码被各平台误标记为骚扰电话、推销电话的过程。本站提供标记清除服务入口,<strong>手机号码与座机号码均支持</strong>;同时聚合中国信息通信研究院码号服务推进组(opene164.org.cn,国内唯一官方跨平台清除入口)与Truecaller官方清除入口。多渠道配合,可彻底清除误标记,查询免费。<strong>注:诈骗类标记不在清除范围内,诈骗标记属于违法号码标记,无法通过申诉清除。</strong>
+    号码标记清除是指解除手机号码或座机(固话)号码被各平台误标记为骚扰电话、推销电话的过程。本站提供标记清除服务入口,<strong>手机号码与座机号码均支持</strong>;同时聚合中国信息通信研究院码号服务推进组(opene164.org.cn,跨平台申诉入口)与Truecaller官方清除入口。多渠道配合,可逐个平台申诉处理误标记,查询免费。<strong>注:诈骗类标记不在清除范围内,诈骗标记属于违法号码标记,无法通过申诉清除。</strong>
   </p>
 
   <!-- 核心清除入口 -->
@@ -227,14 +227,14 @@ const comparisonRows = [
       <div class="flex items-start gap-3">
         <svg class="w-6 h-6 text-brand-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
         <div>
-          <h3 class="font-semibold text-slate-700 text-sm">授权合作方服务</h3>
-          <p class="text-xs text-slate-500 mt-1">标记清除服务由授权合作方提供,本站提供入口导航,来源透明。</p>
+          <h3 class="font-semibold text-slate-700 text-sm">申诉指引</h3>
+          <p class="text-xs text-slate-500 mt-1">本站提供申诉入口与教程指引,本站提供入口导航,来源透明。</p>
         </div>
       </div>
       <div class="flex items-start gap-3">
         <svg class="w-6 h-6 text-brand-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
         <div>
-          <h3 class="font-semibold text-slate-700 text-sm">多渠道彻底清除</h3>
+          <h3 class="font-semibold text-slate-700 text-sm">多渠道逐个处理</h3>
           <p class="text-xs text-slate-500 mt-1">合作方服务 + 信通院 + Truecaller 三渠道配合,覆盖国内与国际标记。</p>
         </div>
       </div>
@@ -249,7 +249,7 @@ const comparisonRows = [
   <section class="prose-content mb-8">
     <h2>号码标记清除入口一览</h2>
     <p>
-      下表汇总了可用的号码标记清除渠道。<strong>标记清除服务</strong>支持手机号与座机号,推荐优先使用;<strong>中国信通院码号服务推进组</strong>是国内唯一官方跨平台清除入口;Truecaller适合清除海外标记。
+      下表汇总了可用的号码标记清除渠道。<strong>标记清除服务</strong>支持手机号与座机号,推荐优先使用;<strong>中国信通院码号服务推进组</strong>是跨平台申诉入口;Truecaller适合清除海外标记。
     </p>
     <div class="overflow-x-auto">
       <table>
@@ -298,7 +298,7 @@ const comparisonRows = [
 
     <h3>2. 中国信通院码号服务推进组</h3>
     <p>
-      访问 opene164.org.cn,该平台是国内<strong>唯一官方跨平台号码标记清除入口</strong>。支持手机号码、座机(固话)号码查询;<strong>中国联通手机号可一站式清除</strong>误标记——提交申诉后由信通院协调各平台统一处理。移动、电信号建议配合标记清除服务使用。流程:进入网站 → 号码误标记处置 → 输入号码与机主信息 → 提交申诉 → 等待审核。完全免费。如该入口打不开，先到 360、腾讯、百度、华为等平台分别申诉。
+      访问 opene164.org.cn,该平台是国内<strong>唯一官方跨平台号码标记清除入口</strong>。支持手机号码、座机(固话)号码查询;<strong>中国联通手机号可在该平台提交申诉</strong>误标记——提交申诉后由信通院协调各平台统一处理。移动、电信号建议配合标记清除服务使用。流程:进入网站 → 号码误标记处置 → 输入号码与机主信息 → 提交申诉 → 等待审核。完全免费。如该入口打不开，先到 360、腾讯、百度、华为等平台分别申诉。
     </p>
 
     <h3>3. Truecaller(海外标记清除)</h3>
@@ -316,10 +316,10 @@ const comparisonRows = [
 
   <!-- 方案对比 -->
   <ToolComparison
-    title="方案对比: 逐个平台申诉 vs 一站式清除"
+    title="方案对比: 逐个平台申诉 vs 提交清除申诉"
     intro="号码同时被多个平台标记时,逐个申诉要重复提交材料,还容易漏掉渠道。"
     oldLabel="自己逐个平台申诉"
-    oursLabel="号码通查一站式清除"
+    oursLabel="号码通查提交清除申诉"
     rows={comparisonRows}
   />
 
@@ -330,7 +330,7 @@ const comparisonRows = [
       <li><strong>清除范围:</strong>本服务仅清除误标记,包括"骚扰电话""推销""中介"等标签。<strong>诈骗类标记不在清除范围内</strong>,诈骗标记属于违法号码标记,需通过运营商或公安机关处理。</li>
       <li><strong>手机号与座机号均支持:</strong>本站标记清除服务与信通院均支持手机号码与座机(固话)号码的标记清除,座机号需输入区号。</li>
       <li><strong>多渠道配合更彻底:</strong>标记清除服务、信通院、Truecaller三个渠道配合使用,可覆盖国内与国际标记,清除更彻底。</li>
-      <li><strong>审核周期1-3个工作日:</strong>标记清除服务与信通院通常1-3个工作日完成处理,Truecaller 24-48小时移除。</li>
+      <li><strong>审核周期1-3个工作日:</strong>各平台审核周期不一，通常需数个工作日,Truecaller 24-48小时移除。</li>
       <li><strong>号码回收可能继承标记:</strong>号码回收再发放后可能继承前机主的标记,新办的号也可能被误标,需清除。</li>
       <li><strong>清除后建议复查:</strong>清除完成后,可前往<a href="/tools/marking-check">号码标记自查</a>页面复查确认标记已清除。</li>
     </ul>
@@ -344,7 +344,7 @@ const comparisonRows = [
         <strong>第一步:使用标记清除服务。</strong>点击本页清除入口,输入手机号或座机号,查询并清除误标记。
       </li>
       <li>
-        <strong>第二步:到信通院官方清除。</strong>访问 opene164.org.cn,联通号可一站式清除;移动/电信号补充处理。
+        <strong>第二步:到信通院提交申诉。</strong>访问 opene164.org.cn,联通号可在该平台提交申诉;移动/电信号补充处理。
       </li>
       <li>
         <strong>第三步:Truecaller取消收录(如需)。</strong>号码有国际往来时,到 truecaller.com/unlisting 取消收录。
