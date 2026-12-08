@@ -20,7 +20,7 @@ const toolWebAppSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: '法人号码核验工具',
-  description: '通过三大运营商官方网关验证手机号码是否为法人实名登记号码，支持企业法人身份核验。',
+  description: '通过三大运营商数据网关验证手机号码是否为法人实名登记号码，支持企业法人身份核验。',
   url: 'https://zangxixitech.cn/tools/legal-number-verify/',
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'Web',
@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: '核验合法吗？会不会侵犯隐私？',
-    a: '核验基于用户主动提交的三要素，通过运营商官方网关进行一致性比对，属于常见的实名认证手段，需取得被核验人授权。号码通查提供入口导航，核验服务由授权合作方提供，数据加密传输、不留存。',
+    a: '核验基于用户主动提交的三要素，通过运营商数据网关进行一致性比对，属于常见的实名认证手段，需取得被核验人授权。号码通查提供入口导航，核验服务由合作方提供，数据加密传输、不留存。',
   },
   {
     q: '核验不通过（不一致）是什么原因？',
@@ -80,7 +80,7 @@ const faqSchema = {
 
 // 可核验数据(仅陈述可验证事实)
 const facts = [
-  { num: '3', unit: '大运营商网关', desc: '移动 / 联通 / 电信官方数据源' },
+  { num: '3', unit: '大运营商网关', desc: '移动 / 联通 / 电信数据通道' },
   { num: '3', unit: '要素一致性校验', desc: '姓名 + 身份证号 + 手机号' },
   { num: '秒级', unit: '返回结果', desc: '运营商网关实时校验' },
   { num: '0', unit: '存储', desc: '核验数据加密传输，不留存' },
@@ -178,7 +178,7 @@ const serviceSchema = {
       <a href={serviceUrl} target="_blank" rel="noopener" class="inline-block px-8 py-4 bg-white text-brand-700 rounded-xl font-bold text-lg hover:bg-brand-50 transition-colors shadow-md">
         立即核验 →
       </a>
-      <p class="text-brand-200 text-sm mt-4">运营商官方数据 · 加密传输 · 不存储</p>
+      <p class="text-brand-200 text-sm mt-4">数据核验通道 · 加密传输 · 不存储</p>
     </div>
   </section>
 
@@ -189,8 +189,8 @@ const serviceSchema = {
       <div class="flex items-start gap-3">
         <svg class="w-6 h-6 text-brand-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
         <div>
-          <h3 class="font-semibold text-slate-700 text-sm">运营商官方数据</h3>
-          <p class="text-xs text-slate-500 mt-1">核验数据来自移动/联通/电信三大运营商官方网关,结果准确可靠。</p>
+          <h3 class="font-semibold text-slate-700 text-sm">数据核验通道</h3>
+          <p class="text-xs text-slate-500 mt-1">核验数据来自移动/联通/电信三大运营商数据网关,结果准确可靠。</p>
         </div>
       </div>
       <div class="flex items-start gap-3">
@@ -211,7 +211,7 @@ const serviceSchema = {
         <svg class="w-6 h-6 text-brand-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
         <div>
           <h3 class="font-semibold text-slate-700 text-sm">授权合作服务</h3>
-          <p class="text-xs text-slate-500 mt-1">核验服务由授权合作方提供,本站提供入口导航,来源透明。</p>
+          <p class="text-xs text-slate-500 mt-1">核验服务由合作方提供,本站提供入口导航,来源透明。</p>
         </div>
       </div>
     </div>
@@ -225,7 +225,7 @@ const serviceSchema = {
   <section class="prose-content mb-8">
     <h2>法人号码核验说明</h2>
     <p>
-      法人号码核验(又称手机号实名认证、三要素核验)是通过运营商数据校验"姓名+身份证号+手机号"三要素是否一致的服务。数据来自中国移动、中国联通、中国电信三大运营商官方网关,核验结果准确可靠。
+      法人号码核验(又称手机号实名认证、三要素核验)是通过运营商数据校验"姓名+身份证号+手机号"三要素是否一致的服务。数据来自中国移动、中国联通、中国电信三大运营商数据网关,核验结果准确可靠。
     </p>
 
     <h3>核验内容</h3>
@@ -305,7 +305,7 @@ const serviceSchema = {
   <section class="bg-slate-100 rounded-xl p-6">
     <h2 class="text-lg font-bold text-slate-800 mb-2">数据来源</h2>
     <p class="text-sm text-slate-600 leading-relaxed">
-      法人号码核验服务由授权合作方提供,核验数据来自中国移动、中国联通、中国电信三大运营商官方网关。核验数据通过加密通道传输,不在服务器存储。本站作为合作方服务的推荐入口,不对核验结果承担责任,但会持续关注服务质量并接受用户反馈。如有疑问请<a href="/contact">联系我们</a>。
+      法人号码核验服务由合作方提供,核验数据来自中国移动、中国联通、中国电信三大运营商数据网关。核验数据通过加密通道传输,不在服务器存储。本站作为合作方服务的推荐入口,不对核验结果承担责任,但会持续关注服务质量并接受用户反馈。如有疑问请<a href="/contact">联系我们</a>。
     </p>
   </section>
 
