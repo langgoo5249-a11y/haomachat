@@ -74,7 +74,7 @@ const faqSchema = {
       name: '号码标记清除需要多长时间？',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: '标记清除服务与信通院通常1-3个工作日完成处理,Truecaller提交取消收录后24-48小时移除。多渠道配合使用,一般1周内可彻底清除。',
+        text: '各平台审核周期不一，通常需数个工作日,Truecaller提交取消收录后24-48小时移除。多渠道配合使用,整体周期因各平台审核而异。',
       },
     },
     {
@@ -82,7 +82,7 @@ const faqSchema = {
       name: '三个清除渠道有什么区别？',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: '标记清除服务支持手机号与座机号,操作便捷,推荐优先使用;中国信通院码号服务推进组是国内唯一官方跨平台入口,中国联通手机号可一站式清除;Truecaller专门处理海外标记。三渠道配合可彻底清除。',
+        text: '标记清除服务支持手机号与座机号,操作便捷,推荐优先使用;中国信通院码号服务推进组是跨平台申诉入口,中国联通手机号可在该平台提交申诉;Truecaller专门处理海外标记。三渠道配合可逐个平台处理。',
       },
     },
   ],
@@ -96,13 +96,13 @@ const faqSchema = {
 >
   <h1 class="text-3xl font-bold text-slate-800 mb-3">号码标记清除渠道对比</h1>
   <p class="text-slate-600 mb-6 leading-relaxed">
-    本页对比可用的号码标记查询与清除渠道,包括标记清除服务(支持手机号与座机号,推荐优先使用)、中国信通院码号服务推进组(国内唯一官方跨平台入口)、Truecaller(全球来电识别,适合海外标记)。三个渠道均支持免费查询,手机号码与座机(固话)号码均可处理。下表从类型、支持号码、费用、特点等维度对比,帮助用户选择合适的清除渠道。
+    本页对比可用的号码标记查询与清除渠道,包括标记清除服务(支持手机号与座机号,推荐优先使用)、中国信通院码号服务推进组(跨平台申诉入口)、Truecaller(全球来电识别,适合海外标记)。三个渠道均支持免费查询,手机号码与座机(固话)号码均可处理。下表从类型、支持号码、费用、特点等维度对比,帮助用户选择合适的清除渠道。
   </p>
 
   <section class="prose-content mb-8">
     <h2>号码标记清除渠道对比表</h2>
     <p>
-      下表汇总了 <strong>3 个</strong>号码标记查询与清除渠道。其中<strong>标记清除服务</strong>支持手机号与座机号,推荐优先使用;<strong>中国信通院码号服务推进组</strong>是国内唯一官方跨平台号码标记查询与清除入口;Truecaller适合处理海外标记。三个渠道配合使用可覆盖国内与国际标记。
+      下表汇总了 <strong>3 个</strong>号码标记查询与清除渠道。其中<strong>标记清除服务</strong>支持手机号与座机号,推荐优先使用;<strong>中国信通院码号服务推进组</strong>是跨平台号码标记查询与申诉入口;Truecaller适合处理海外标记。三个渠道配合使用可覆盖国内与国际标记。
     </p>
     <div class="overflow-x-auto">
       <table class="w-full text-sm border-collapse my-6">
@@ -145,11 +145,11 @@ const faqSchema = {
   <section class="prose-content mb-8">
     <h2>如何选择清除渠道</h2>
     <p>
-      号码被误标记后,建议按以下顺序操作,多渠道配合可彻底清除:
+      号码被误标记后,建议按以下顺序操作,多渠道配合逐个平台处理:
     </p>
     <ul>
       <li><strong>第一步:使用标记清除服务。</strong>支持手机号与座机号,一站式查询并清除误标记,推荐优先使用,操作便捷高效。</li>
-      <li><strong>第二步:到信通院官方清除。</strong>访问 opene164.org.cn,国内唯一官方跨平台清除入口,中国联通手机号可一站式清除。如该入口打不开，先到 360、腾讯、百度、华为等平台分别申诉。</li>
+      <li><strong>第二步:到信通院提交申诉。</strong>访问 opene164.org.cn,跨平台申诉入口,中国联通手机号可在该平台提交申诉。如该入口打不开，先到 360、腾讯、百度、华为等平台分别申诉。</li>
       <li><strong>第三步:Truecaller取消收录(如需)。</strong>号码有国际往来或被海外用户标记时,到 truecaller.com/unlisting 取消收录,24-48小时移除。</li>
     </ul>
   </section>
@@ -166,7 +166,7 @@ const faqSchema = {
       <tbody>
         <tr><td class="p-3 border border-slate-200">手机号被误标记,需快速清除</td><td class="p-3 border border-slate-200">标记清除服务(优先) + 信通院</td></tr>
         <tr><td class="p-3 border border-slate-200">座机(固话)号码被误标记</td><td class="p-3 border border-slate-200">标记清除服务 + 信通院(均支持座机号)</td></tr>
-        <tr><td class="p-3 border border-slate-200">联通手机号误标记</td><td class="p-3 border border-slate-200">信通院(可一站式清除)</td></tr>
+        <tr><td class="p-3 border border-slate-200">联通手机号误标记</td><td class="p-3 border border-slate-200">信通院(可提交清除申诉)</td></tr>
         <tr><td class="p-3 border border-slate-200">号码有国际往来,被海外标记</td><td class="p-3 border border-slate-200">Truecaller(truecaller.com/unlisting)</td></tr>
         <tr><td class="p-3 border border-slate-200">不确定号码被哪些平台标记</td><td class="p-3 border border-slate-200">先到标记自查页查询,再针对性清除</td></tr>
       </tbody>
@@ -204,14 +204,14 @@ const faqSchema = {
             号码标记清除需要多长时间？
             <svg class="w-6 h-5 text-slate-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </summary>
-          <p class="text-sm text-slate-600 mt-2 leading-relaxed">标记清除服务与信通院通常 1-3 个工作日完成处理，Truecaller 提交取消收录后 24-48 小时移除。多渠道配合使用，一般 1 周内可彻底清除。</p>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">各平台审核周期不一，通常需数个工作日，Truecaller 提交取消收录后 24-48 小时移除。多渠道配合使用，整体周期因各平台审核而异。</p>
         </details>
         <details class="group p-4">
           <summary class="font-medium text-slate-800 cursor-pointer list-none flex items-center justify-between">
             三个清除渠道有什么区别？
             <svg class="w-6 h-5 text-slate-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </summary>
-          <p class="text-sm text-slate-600 mt-2 leading-relaxed">标记清除服务支持手机号与座机号，操作便捷，推荐优先使用；中国信通院码号服务推进组是国内唯一官方跨平台入口，中国联通手机号可一站式清除；Truecaller 专门处理海外标记。三渠道配合可彻底清除。</p>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">标记清除服务支持手机号与座机号，操作便捷，推荐优先使用；中国信通院码号服务推进组是跨平台申诉入口，中国联通手机号可在该平台提交申诉；Truecaller 专门处理海外标记。三渠道配合可逐个平台处理。</p>
         </details>
       </div>
     </div>
