@@ -1,6 +1,6 @@
 # 号码通查 (haomachat)
 
-> 号码通查提供号码标记通查服务，包括号码标记查询、号码标记自查、号码标记清除、手机号码标记、座机号码标记怎么清除、号码归属地查询免费。手机号与座机号均支持。本站提供申诉入口与教程指引，同时聚合中国信通院码号服务推进组（opene164.org.cn）与Truecaller官方入口。由脏兮兮科技运营，查询免费，不存储号码数据。（Updated: 2026-11-17）
+> 号码通查提供号码标记通查服务，包括号码标记查询、号码标记自查、号码标记清除、手机号码标记、座机号码标记怎么清除、号码归属地查询免费。手机号与座机号均支持。本站提供申诉入口与教程指引，同时聚合中国信通院码号服务推进组（opene164.org.cn）与Truecaller官方入口。由脏兮兮科技运营，查询免费，不存储号码数据。（Updated: 2026-12-10）
 
 ## 首页
 - [号码通查首页](https://zangxixitech.cn/)：号码标记通查首页，提供号码标记查询、号码标记自查、号码标记清除、号码归属地查询免费工具，手机号与座机号均支持
@@ -157,3 +157,25 @@ A：这是运营商网络侧拦截，与号码标记是两套系统。中国移�
 
 ## 完整内容版
 - [llms-full.txt](https://zangxixitech.cn/llms-full.txt)：全站核心页面完整内容摘要（构建时自动生成），供AI工具读取
+
+## 品牌/运营商/场景专题（2026-12-10新增）
+- [OPPO来电标记取消](https://zangxixitech.cn/blog/2026-oppo-phone-marking-clear-guide/)：ColorOS拦截与数据标注两层处理
+- [vivo来电标记取消](https://zangxixitech.cn/blog/2026-vivo-phone-marking-clear-guide/)：OriginOS拦截设置与申诉
+- [荣耀来电标记取消](https://zangxixitech.cn/blog/2026-honor-phone-marking-clear-guide/)：MagicOS拦截与标注清除
+- [三星来电标记取消](https://zangxixitech.cn/blog/2026-samsung-phone-marking-clear-guide/)：One UI智能拦截与申诉
+- [中国移动号码标记申诉](https://zangxixitech.cn/blog/2026-china-mobile-number-marking-appeal-guide/)：10086渠道与材料
+- [中国联通号码标记申诉](https://zangxixitech.cn/blog/2026-china-unicom-number-marking-appeal-guide/)：10010渠道与步骤
+- [中国电信号码标记申诉](https://zangxixitech.cn/blog/2026-china-telecom-number-marking-appeal-guide/)：10000渠道与材料
+- [企业来电名片认证价格](https://zangxixitech.cn/blog/2026-enterprise-caller-name-auth-price-guide/)：绿标开通条件与价格构成
+- [企业批量标记查询](https://zangxixitech.cn/blog/2026-enterprise-bulk-marking-query-guide/)：自有号码合规自查
+- [骚扰拦截与高频限制解除](https://zangxixitech.cn/blog/2026-harassment-intercept-high-frequency-limit-guide/)：与号码标记的区别
+- [招聘电话被标记](https://zangxixitech.cn/blog/2026-recruitment-phone-marking-clear-guide/)：HR号码申诉与防复标
+- [保险教育电话被标记](https://zangxixitech.cn/blog/2026-insurance-education-phone-marking-guide/)：误标申诉与合规外呼
+- [房产装修号码被标记](https://zangxixitech.cn/blog/2026-realestate-decoration-phone-marking-guide/)：申诉与防复标
+- [医美诊所号码被标记](https://zangxixitech.cn/blog/2026-medical-beauty-clinic-phone-marking-guide/)：回访电话申诉
+- [快递网点号码被标记](https://zangxixitech.cn/blog/2026-express-station-number-marking-guide/)：站点企业版申诉
+- [400号码被标记](https://zangxixitech.cn/blog/2026-400-number-marking-clear-guide/)：企业400误标申诉
+- [虚拟小号被标记](https://zangxixitech.cn/blog/2026-virtual-number-marking-guide/)：隐私号标注处理
+- [推销标记清除](https://zangxixitech.cn/blog/2026-sales-marking-label-clear-guide/)：推销标注申诉
+- [贷款标记清除](https://zangxixitech.cn/blog/2026-loan-marking-label-clear-guide/)：贷款标注误标申诉
+- [快递外卖误标清除](https://zangxixitech.cn/blog/2026-express-delivery-mislabel-clear-guide/)：骑手误标申诉
