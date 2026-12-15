@@ -1,8 +1,8 @@
 ---
 title: "中国联通号码被标记怎么申诉？10010渠道与解除步骤"
-description: "中国联通手机号被标骚扰电话怎么申诉？区分数据标注与联通网络拦截，给出10010、联通APP、营业厅申诉路径与材料，附防复标建议。"
+description: "中国联通手机号被标骚扰电话怎么申诉？区分数据标注与联通网络拦截，给出10010、联通APP、营业厅申诉路径与材料，附防复标建议与信通院跨平台申诉说明。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-china-unicom-number-marking-appeal.jpg"
 heroDescription: "中国联通号码被标记怎么申诉？10010渠道与解除步骤配图：手机来电标记申诉示意图"
