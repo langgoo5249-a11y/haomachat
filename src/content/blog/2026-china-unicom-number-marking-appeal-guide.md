@@ -4,6 +4,8 @@ description: "中国联通手机号被标骚扰电话怎么申诉？区分数据
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-china-unicom-number-marking-appeal.jpg"
+heroDescription: "中国联通号码被标记怎么申诉？10010渠道与解除步骤配图：手机来电标记申诉示意图"
 tags: ["号码标记申诉", "中国联通", "运营商"]
 howToSteps:
   - name: "先自查标注来源"
