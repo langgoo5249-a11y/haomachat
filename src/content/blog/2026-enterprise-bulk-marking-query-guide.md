@@ -4,6 +4,8 @@ description: "企业批量查询自有号码标记状态的合规做法：只查
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-enterprise-bulk-marking-query.jpg"
+heroDescription: "企业号码标记批量查询怎么做？自有号码合规自查指南配图：手机来电标记申诉示意图"
 tags: ["企业号码标记", "批量查询", "号码标记查询"]
 howToSteps:
   - name: "先自查标注来源"
