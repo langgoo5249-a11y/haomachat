@@ -1,8 +1,8 @@
 ---
 title: "vivo手机骚扰电话标记怎么取消？OriginOS拦截设置与标注申诉指南"
-description: "vivo手机来电被标骚扰、推销怎么取消？讲清OriginOS骚扰拦截与数据标注的区别，查来源、调规则、免费申诉清除三步走，附防复标做法。"
+description: "vivo手机来电被标骚扰、推销怎么取消？讲清OriginOS骚扰拦截与数据标注的区别，查来源、调规则、免费申诉清除三步走，附防复标做法与申诉材料清单。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-vivo-phone-marking-clear.jpg"
 heroDescription: "vivo手机骚扰电话标记怎么取消？OriginOS拦截设置与标注申诉指南配图：手机来电标记申诉示意图"
