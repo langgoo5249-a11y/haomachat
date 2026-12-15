@@ -1,8 +1,8 @@
 ---
 title: "快递网点、外卖站点号码被标记怎么办？企业版申诉指南"
-description: "快递网点、外卖站点座机与手机号被标骚扰、推销怎么申诉？区别骑手个人号与站点企业号，给出批量自查与申诉材料。"
+description: "快递网点、外卖站点座机与手机号被标骚扰、推销怎么申诉？区别骑手个人号与站点企业号，给出批量自查与申诉材料，附企业认证与站点号码防复标管理建议。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-express-station-number-marking.jpg"
 heroDescription: "快递网点、外卖站点号码被标记怎么办？企业版申诉指南配图：手机来电标记申诉示意图"
