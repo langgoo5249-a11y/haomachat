@@ -4,6 +4,8 @@ description: "中国移动手机号被标骚扰、推销怎么申诉解除？区
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-china-mobile-number-marking-appeal.jpg"
+heroDescription: "中国移动号码被标记怎么申诉？10086渠道与材料全解配图：手机来电标记申诉示意图"
 tags: ["号码标记申诉", "中国移动", "运营商"]
 howToSteps:
   - name: "先自查标注来源"
