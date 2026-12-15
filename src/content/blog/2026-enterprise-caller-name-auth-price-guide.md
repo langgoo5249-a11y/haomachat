@@ -4,6 +4,8 @@ description: "企业来电名片、号码认证绿标开通条件与价格构成
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-enterprise-caller-name-auth-price.jpg"
+heroDescription: "企业来电名片与号码认证多少钱？绿标开通条件与价格构成配图：手机来电标记申诉示意图"
 tags: ["企业号码标记", "号码认证", "来电名片"]
 howToSteps:
   - name: "先自查标注来源"
