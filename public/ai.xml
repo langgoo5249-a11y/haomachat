@@ -3,7 +3,7 @@
   ai.xml - AI 搜索引擎爬虫发现与指引文件
   作用: 告知 AI 爬虫(GPTBot/ClaudeBot/Bytespider/PerplexityBot等)本站内容结构与抓取规则
   位置: /ai.xml (根目录)
-  更新: 2026-11-17
+  更新: 2026-12-15
 -->
 <ai>
   <metadata>
@@ -11,7 +11,7 @@
     <name>号码通查</name>
     <description>号码标记通查服务,包括号码标记查询、号码标记自查、号码标记清除、手机号码标记、座机号码标记怎么清除、号码归属地查询免费。</description>
     <language>zh-CN</language>
-    <updated>2026-11-17</updated>
+    <updated>2026-12-15</updated>
     <operator>脏兮兮科技（品牌：号码通查）</operator>
   </metadata>
 
@@ -136,6 +136,28 @@
     <priority url="https://zangxixitech.cn/blog/2026-huawei-phone-marking-close-guide/" type="article" keywords="华为手机来电显示骚扰电话怎么关闭,华为标记来源,HarmonyOS拦截设置" />
     <priority url="https://zangxixitech.cn/blog/2026-xiaomi-phone-marking-clear-guide/" type="article" keywords="小米手机被标记骚扰电话怎么解除,MIUI骚扰拦截,小米标记清除" />
     <priority url="https://zangxixitech.cn/blog/2026-small-shop-owner-marking-clear-guide/" type="article" keywords="小店老板手机号被标骚扰电话怎么办,接单号被标记,个体户号码标记" />
+    <!-- 博客文章 - 品牌/运营商/场景专题（2026-12-10 新增，2026-12-15 同步） -->
+    <priority url="https://zangxixitech.cn/blog/2026-oppo-phone-marking-clear-guide/" type="article" keywords="OPPO来电标记取消,ColorOS骚扰拦截,OPPO号码标记申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-vivo-phone-marking-clear-guide/" type="article" keywords="vivo来电标记取消,OriginOS骚扰拦截,vivo号码标记申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-honor-phone-marking-clear-guide/" type="article" keywords="荣耀来电标记取消,MagicOS骚扰拦截,荣耀号码标记申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-samsung-phone-marking-clear-guide/" type="article" keywords="三星来电标记取消,One UI智能拦截,三星号码标记申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-china-mobile-number-marking-appeal-guide/" type="article" keywords="中国移动号码标记申诉,10086申诉,移动高频骚扰防护" />
+    <priority url="https://zangxixitech.cn/blog/2026-china-unicom-number-marking-appeal-guide/" type="article" keywords="中国联通号码标记申诉,10010申诉,联通网络拦截" />
+    <priority url="https://zangxixitech.cn/blog/2026-china-telecom-number-marking-appeal-guide/" type="article" keywords="中国电信号码标记申诉,10000申诉,电信天翼防骚扰" />
+    <priority url="https://zangxixitech.cn/blog/2026-enterprise-caller-name-auth-price-guide/" type="article" keywords="企业来电名片认证价格,号码认证绿标开通条件" />
+    <priority url="https://zangxixitech.cn/blog/2026-enterprise-bulk-marking-query-guide/" type="article" keywords="企业批量查询号码标记,自有号码标记自查合规" />
+    <priority url="https://zangxixitech.cn/blog/2026-harassment-intercept-high-frequency-limit-guide/" type="article" keywords="骚扰拦截解除,高频呼叫限制解除,号码标记与拦截区别" />
+    <priority url="https://zangxixitech.cn/blog/2026-recruitment-phone-marking-clear-guide/" type="article" keywords="招聘电话被标记,HR号码被标骚扰申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-insurance-education-phone-marking-guide/" type="article" keywords="保险电话被标记,教育培训号码被标推销申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-realestate-decoration-phone-marking-guide/" type="article" keywords="房产中介号码被标记,装修公司座机被标记申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-medical-beauty-clinic-phone-marking-guide/" type="article" keywords="医美诊所号码被标记,口腔诊所回访电话被标申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-express-station-number-marking-guide/" type="article" keywords="快递网点号码被标记,外卖站点座机被标申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-400-number-marking-clear-guide/" type="article" keywords="400号码被标记骚扰,400号码申诉清除" />
+    <priority url="https://zangxixitech.cn/blog/2026-virtual-number-marking-guide/" type="article" keywords="虚拟小号被标记,隐私中间号被标申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-sales-marking-label-clear-guide/" type="article" keywords="推销标记清除,号码被标推销电话申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-loan-marking-label-clear-guide/" type="article" keywords="贷款标记清除,号码被标贷款金融推销申诉" />
+    <priority url="https://zangxixitech.cn/blog/2026-express-delivery-mislabel-clear-guide/" type="article" keywords="快递员号码被误标,外卖骑手号码被标诈骗清除" />
+    <priority url="https://zangxixitech.cn/blog/2026-12321-report-vs-number-marking-guide/" type="article" keywords="被12321举报后号码会怎样,12321举报与号码标记区别" />
   </content>
 
   <!-- 权威数据来源 -->
