@@ -1,8 +1,8 @@
 ---
 title: "企业号码标记批量查询怎么做？自有号码合规自查指南"
-description: "企业批量查询自有号码标记状态的合规做法：只查自有号码、权限校验、结果分级处理与申诉排期，避免违规查询他人号码数据。"
+description: "企业批量查询自有号码标记状态的合规做法：只查自有号码、权限校验、结果分级处理与申诉排期，避免违规查询他人号码数据，附批量自查清单与申诉优先级排法。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-enterprise-bulk-marking-query.jpg"
 heroDescription: "企业号码标记批量查询怎么做？自有号码合规自查指南配图：手机来电标记申诉示意图"
