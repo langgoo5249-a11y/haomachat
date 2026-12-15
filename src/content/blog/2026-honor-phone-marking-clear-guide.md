@@ -4,6 +4,8 @@ description: "荣耀手机来电显示骚扰电话标记怎么取消？区分Mag
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-honor-phone-marking-clear.jpg"
+heroDescription: "荣耀手机来电标记怎么取消？骚扰拦截设置与标注清除申诉指南配图：手机来电标记申诉示意图"
 tags: ["号码标记清除", "荣耀", "骚扰电话"]
 howToSteps:
   - name: "先自查标注来源"
