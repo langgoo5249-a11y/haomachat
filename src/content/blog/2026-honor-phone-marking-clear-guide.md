@@ -1,8 +1,8 @@
 ---
 title: "荣耀手机来电标记怎么取消？骚扰拦截设置与标注清除申诉指南"
-description: "荣耀手机来电显示骚扰电话标记怎么取消？区分MagicOS拦截规则与数据标注，给出查来源、调整拦截、向平台免费申诉的步骤与材料清单。"
+description: "荣耀手机来电显示骚扰电话标记怎么取消？区分MagicOS拦截规则与数据标注，给出查来源、调整拦截、向平台免费申诉的步骤与材料清单，附申诉后复测要点。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-honor-phone-marking-clear.jpg"
 heroDescription: "荣耀手机来电标记怎么取消？骚扰拦截设置与标注清除申诉指南配图：手机来电标记申诉示意图"
