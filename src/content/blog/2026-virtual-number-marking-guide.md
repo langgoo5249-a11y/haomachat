@@ -4,6 +4,8 @@ description: "虚拟小号、隐私中间号被标骚扰、诈骗怎么处理？
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-virtual-number-marking.jpg"
+heroDescription: "虚拟小号被标记怎么办？隐私号、中间号标注处理指南配图：手机来电标记申诉示意图"
 tags: ["号码标记清除", "虚拟号", "隐私号"]
 howToSteps:
   - name: "先自查标注来源"
