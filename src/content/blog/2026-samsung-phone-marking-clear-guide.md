@@ -1,8 +1,8 @@
 ---
 title: "三星手机来电标记怎么取消？骚扰电话标注关闭与申诉指南"
-description: "三星手机来电显示骚扰、诈骗标记怎么取消？讲清One UI智能拦截与数据标注来源，关闭误拦、查标注来源、免费申诉清除的完整路径。"
+description: "三星手机来电显示骚扰、诈骗标记怎么取消？讲清One UI智能拦截与数据标注来源，关闭误拦、查标注来源、免费申诉清除的完整路径，附材料清单与防复标做法。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-samsung-phone-marking-clear.jpg"
 heroDescription: "三星手机来电标记怎么取消？骚扰电话标注关闭与申诉指南配图：手机来电标记申诉示意图"
