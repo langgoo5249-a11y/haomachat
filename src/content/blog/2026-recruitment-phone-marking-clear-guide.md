@@ -4,6 +4,8 @@ description: "招聘、HR电话被标骚扰、推销怎么申诉？讲清招聘�
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-recruitment-phone-marking-clear.jpg"
+heroDescription: "招聘电话被标记骚扰怎么办？HR号码误标申诉与防复标配图：手机来电标记申诉示意图"
 tags: ["号码标记清除", "招聘", "企业号码标记"]
 howToSteps:
   - name: "先自查标注来源"
