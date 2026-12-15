@@ -236,6 +236,20 @@
 # 作者笔名更正: 郎工 -> 吕工 (2026-10-19), slug langgong -> lvgong
 /authors/langgong/ /authors/lvgong/ 301
 
+# 旧/guides/* 路径救援 (2026-12-15: 必应主力页404, 权重泄漏)
+ /guides/phone-number-marking-check /tools/marking-check/ 301
+/guides/phone-number-marking-check/ /tools/marking-check/ 301
+/guides/phone-number-marking-clear /tools/marking-clear/ 301
+/guides/phone-number-marking-clear/ /tools/marking-clear/ 301
+/guides/sogou-number-marking-guide /blog/2026-sogou-number-marking-appeal-guide/ 301
+/guides/sogou-number-marking-guide/ /blog/2026-sogou-number-marking-appeal-guide/ 301
+/guides/dianhua-number-marking-guide /blog/2026-dianhua-number-marking-appeal-guide/ 301
+/guides/dianhua-number-marking-guide/ /blog/2026-dianhua-number-marking-appeal-guide/ 301
+/guides/tencent-number-marking-guide /blog/2026-tencent-phone-manager-marking-appeal-guide/ 301
+/guides/tencent-number-marking-guide/ /blog/2026-tencent-phone-manager-marking-appeal-guide/ 301
+/guides/sim-card-guide /guide/sim-card-guide/ 301
+/guides/sim-card-guide/ /guide/sim-card-guide/ 301
+
 # ===== 动态规则区 (* 通配, 上限100条, 必须置于文件末尾) =====
 # 语法注意: 源路径必须用 * 通配符而非 :splat 占位符 —— Cloudflare 文档明确
 # 占位符不匹配斜杠(分隔符即 /), 旧 :splat 写法导致 /en/tools/xxx/ 带尾斜杠的
