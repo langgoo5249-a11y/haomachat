@@ -1,8 +1,8 @@
 ---
 title: "中国电信号码被标记怎么申诉？10000渠道与材料清单"
-description: "中国电信手机号、座机被标骚扰、推销怎么申诉？区分数据标注与电信拦截，给出10000、电信APP、营业厅渠道、材料与周期口径。"
+description: "中国电信手机号、座机被标骚扰、推销怎么申诉？区分数据标注与电信拦截，给出10000、电信APP、营业厅渠道、材料与周期口径，附申诉后复测与防复标建议。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-china-telecom-number-marking-appeal.jpg"
 heroDescription: "中国电信号码被标记怎么申诉？10000渠道与材料清单配图：手机来电标记申诉示意图"
