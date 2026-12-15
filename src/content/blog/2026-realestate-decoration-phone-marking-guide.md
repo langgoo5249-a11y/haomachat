@@ -4,6 +4,8 @@ description: "房产中介、装修公司座机与手机号被标中介、推销
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-realestate-decoration-phone-marking.jpg"
+heroDescription: "房产中介、装修公司号码被标记怎么办？申诉与防复标指南配图：手机来电标记申诉示意图"
 tags: ["号码标记清除", "房产中介", "装修"]
 howToSteps:
   - name: "先自查标注来源"
