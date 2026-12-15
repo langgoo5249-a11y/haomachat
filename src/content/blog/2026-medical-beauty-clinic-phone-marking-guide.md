@@ -1,8 +1,8 @@
 ---
 title: "医美、口腔诊所号码被标记怎么办？回访电话误标申诉指南"
-description: "医美、口腔诊所回访与预约电话被标推销、骚扰怎么申诉？给出医疗机构资质材料、申诉路径与来电名片认证建议。"
+description: "医美、口腔诊所回访与预约电话被标推销、骚扰怎么申诉？给出医疗机构资质材料、申诉路径与来电名片认证建议，帮诊所恢复患者接听率并降低再次被标记的概率。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-medical-beauty-clinic-phone-marking.jpg"
 heroDescription: "医美、口腔诊所号码被标记怎么办？回访电话误标申诉指南配图：手机来电标记申诉示意图"
