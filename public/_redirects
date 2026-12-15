@@ -20,6 +20,8 @@
 
 /sitemap.xml /sitemap-index.xml 301
 /number-lookup /tools/attribution/ 301
+/number /tools/attribution/ 301
+/spam /tools/marking-check/ 301
 /marking /tools/marking-check/ 301
 /clear /tools/marking-clear/ 301
 # 同质内容合并(2026-10-05): 虚商170/171两篇内容高度重叠, 合并为一篇权威长文
