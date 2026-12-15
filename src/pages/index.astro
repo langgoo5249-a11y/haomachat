@@ -141,11 +141,11 @@ const latestPosts = (await getCollection('blog'))
   .slice(0, 6);
 ---
 <BaseLayout
-  title="号码被标记骚扰电话怎么办？免费查询与申诉指引（手机/座机）| 号码通查"
+  title="号码标记查询与清除：免费查标记，清除按次收费 | 号码通查"
   description="号码被误标骚扰、推销、诈骗？号码通查提供免费标记查询与清除入口，聚合中国信通院码号服务推进组与Truecaller官方渠道，手机与座机均支持，申诉周期以平台审核为准，不存储号码、查询免费，清除标记按次收费。本页汇总免费查询入口、六大平台分平台申诉指引与号码认证绿标防复标方案，帮你快速恢复来电显示。"
   schema={[faqSchema, webPageSchema]}
   breadcrumbs={breadcrumbs}
-  keywords={['号码标记通查','号码标记查询','号码标记自查','号码标记清除','手机号码标记','座机号码标记怎么清除','号码归属地查询免费','骚扰电话标记']}
+  keywords={['号码标记查询','号码标记清除','诈骗电话号码查询','骚扰电话号码查询','号码反查','电话号码查询','号码标记自查','号码通查']}
 >
   <!-- Hero 区 -->
   <section class="mb-10 pt-4">
@@ -198,7 +198,7 @@ const latestPosts = (await getCollection('blog'))
   <!-- 服务工具 -->
   <section class="mb-10">
     <h2 class="text-xl font-bold text-slate-800 mb-5">号码标记查询与清除工具</h2>
-    <p class="text-sm text-slate-500 mb-5">工具覆盖从查询到清除的全流程（查询免费，清除按次收费）：先用<a href="/tools/marking-check/" class="text-brand-600 hover:underline">号码标记自查</a>查各平台标记状态，再到<a href="/tools/marking-clear/" class="text-brand-600 hover:underline">号码标记清除</a>按平台申诉；企业法人号先做<a href="/tools/legal-number-verify/" class="text-brand-600 hover:underline">法人号码核验</a>，顺手用<a href="/tools/attribution/" class="text-brand-600 hover:underline">号码归属地查询</a>核对号码信息。查询免费，不存储号码数据。</p>
+    <p class="text-sm text-slate-500 mb-5">工具覆盖从查询到清除的全流程（查询免费，清除按次收费）：先用<a href="/tools/marking-check/" class="text-brand-600 hover:underline">号码标记自查</a>查各平台标记状态，再到<a href="/tools/marking-clear/" class="text-brand-600 hover:underline">号码标记清除</a>按平台申诉；企业法人号先做<a href="/tools/legal-number-verify/" class="text-brand-600 hover:underline">法人号码核验</a>，顺手用<a href="/tools/attribution/" class="text-brand-600 hover:underline">号码归属地查询</a>核对号码信息。查询免费，不存储号码数据。陌生来电先看<a href="/blog/2026-scam-harassment-number-query-guide/" class="text-brand-600 hover:underline">诈骗电话号码查询与号码反查指南</a>分清查谁，再免费查询。</p>
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
       {tools.map((tool) => (
         <a href={tool.href} class={`card p-5 ${tool.primary ? 'ring-1 ring-brand-200' : ''}`}>
