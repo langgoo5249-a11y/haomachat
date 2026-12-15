@@ -1,8 +1,8 @@
 ---
 title: "快递外卖号码被误标骚扰怎么清除？误标申诉指南"
-description: "快递员、外卖骑手号码被误标骚扰、诈骗怎么清除？讲清误标申诉材料、工作证明与平台申诉路径，官方渠道免费。"
+description: "快递员、外卖骑手号码被误标骚扰、诈骗怎么清除？讲清误标申诉材料、工作证明与平台申诉路径，官方渠道免费，附申诉被驳回补材料与降低复标概率的实操做法。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-express-delivery-mislabel-clear.jpg"
 heroDescription: "快递外卖号码被误标骚扰怎么清除？误标申诉指南配图：手机来电标记申诉示意图"
