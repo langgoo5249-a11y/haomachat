@@ -4,6 +4,8 @@ description: "保险、教育培训机构号码被标推销、骚扰怎么申诉
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-insurance-education-phone-marking.jpg"
+heroDescription: "保险、教育机构电话被标记怎么办？误标申诉与合规外呼配图：手机来电标记申诉示意图"
 tags: ["号码标记清除", "保险", "教育"]
 howToSteps:
   - name: "先自查标注来源"
