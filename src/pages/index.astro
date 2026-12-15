@@ -81,7 +81,7 @@ const guides = [
 const steps = [
   { num: '01', title: '查询标记', desc: '输入手机号或座机号,查询各平台标记情况', icon: icons.search },
   { num: '02', title: '选择渠道', desc: '根据标记平台,选择清除服务或信通院入口', icon: icons.document },
-  { num: '03', title: '清除完成', desc: '提交申诉后1-3个工作日完成清除,来电恢复正常', icon: icons.shield },
+  { num: '03', title: '清除完成', desc: '提交申诉后等待平台审核,周期以平台审核为准,通过后复测确认', icon: icons.shield },
 ];
 
 // 场景导航
@@ -122,7 +122,7 @@ const trustBadges = [
 // 数据统计
 const stats = [
   { num: '3', unit: '大渠道', desc: '合作方+信通院+Truecaller' },
-  { num: '1-3', unit: '工作日', desc: '标记清除处理周期' },
+  { num: '免费', unit: '申诉', desc: '官方渠道申诉不收费' },
   { num: '100%', unit: '免费', desc: '查询与官方申诉均免费' },
 ];
 
@@ -479,7 +479,7 @@ const latestPosts = (await getCollection('blog'))
   <!-- 底部 CTA 行动号召 -->
   <section class="mb-10 bg-gradient-to-r from-brand-600 to-brand-500 rounded-2xl p-8 text-center text-white">
     <h2 class="text-2xl font-bold mb-3">还在为号码被标记烦恼?</h2>
-    <p class="text-brand-100 mb-6 max-w-2xl mx-auto">立即使用标记清除服务,手机号与座机号均支持,1-3个工作日恢复正常来电显示</p>
+    <p class="text-brand-100 mb-6 max-w-2xl mx-auto">立即使用标记清除服务,手机号与座机号均支持,申诉周期以平台审核为准</p>
     <div class="flex flex-wrap justify-center gap-3">
       <a href={serviceUrl} target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-7 py-3 bg-white text-brand-700 rounded-lg font-medium hover:bg-brand-50 transition-colors shadow-sm">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={icons.clear}/></svg>
