@@ -4,6 +4,8 @@ description: "400号码被标骚扰、推销怎么申诉清除？讲清400号码
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-400-number-marking-clear.jpg"
+heroDescription: "400号码被标记骚扰怎么办？企业400电话误标申诉指南配图：手机来电标记申诉示意图"
 tags: ["企业号码标记", "400号码", "号码标记清除"]
 howToSteps:
   - name: "先自查标注来源"
