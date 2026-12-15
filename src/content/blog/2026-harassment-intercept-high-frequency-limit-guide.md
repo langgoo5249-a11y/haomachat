@@ -4,6 +4,8 @@ description: "电话打不通、被限制呼叫是骚扰拦截还是号码标记
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-harassment-intercept-high-frequency-limit.jpg"
+heroDescription: "骚扰拦截与高频呼叫限制怎么解除？与号码标记的区别配图：手机来电标记申诉示意图"
 tags: ["骚扰拦截", "高频呼叫", "运营商"]
 howToSteps:
   - name: "先自查标注来源"
