@@ -4,6 +4,8 @@ description: "快递员、外卖骑手号码被误标骚扰、诈骗怎么清除
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-express-delivery-mislabel-clear.jpg"
+heroDescription: "快递外卖号码被误标骚扰怎么清除？误标申诉指南配图：手机来电标记申诉示意图"
 tags: ["号码标记清除", "快递外卖", "号码误标"]
 howToSteps:
   - name: "先自查标注来源"
