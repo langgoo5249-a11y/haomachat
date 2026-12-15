@@ -4,6 +4,8 @@ description: "号码被标贷款、金融推销怎么申诉？区分真实金融
 pubDate: 2026-12-10
 updatedDate: 2026-12-10
 author: "号码通查编辑部"
+heroImage: "/images/blog-hero-loan-marking-label-clear.jpg"
+heroDescription: "号码被标记为贷款电话怎么清除？贷款标注误标申诉指南配图：手机来电标记申诉示意图"
 tags: ["号码标记清除", "贷款标记"]
 howToSteps:
   - name: "先自查标注来源"
