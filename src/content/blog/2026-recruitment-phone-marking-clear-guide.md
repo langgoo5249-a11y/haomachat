@@ -1,8 +1,8 @@
 ---
 title: "招聘电话被标记骚扰怎么办？HR号码误标申诉与防复标"
-description: "招聘、HR电话被标骚扰、推销怎么申诉？讲清招聘外呼为何易被标、申诉材料（营业执照、在职证明）、企业认证与防复标做法。"
+description: "招聘、HR电话被标骚扰、推销怎么申诉？讲清招聘外呼为何易被标、申诉材料（营业执照、在职证明）、企业认证与防复标做法，帮HR恢复候选人接听率。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-recruitment-phone-marking-clear.jpg"
 heroDescription: "招聘电话被标记骚扰怎么办？HR号码误标申诉与防复标配图：手机来电标记申诉示意图"
