@@ -1,8 +1,8 @@
 ---
 title: "房产中介、装修公司号码被标记怎么办？申诉与防复标指南"
-description: "房产中介、装修公司座机与手机号被标中介、推销怎么处理？讲清标注来源、申诉材料、企业认证与外呼规范，降低复标概率。"
+description: "房产中介、装修公司座机与手机号被标中介、推销怎么处理？讲清标注来源、申诉材料、企业认证与外呼规范，降低复标概率，附门店号码批量自查与申诉排期建议。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-realestate-decoration-phone-marking.jpg"
 heroDescription: "房产中介、装修公司号码被标记怎么办？申诉与防复标指南配图：手机来电标记申诉示意图"
