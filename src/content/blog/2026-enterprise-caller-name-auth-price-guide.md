@@ -1,8 +1,8 @@
 ---
 title: "企业来电名片与号码认证多少钱？绿标开通条件与价格构成"
-description: "企业来电名片、号码认证绿标开通条件与价格构成全解：需要什么资质、费用由什么决定、与标记清除的区别，避免被包清话术误导，价格以服务商报价为准。"
+description: "企业来电名片、号码认证绿标开通要多少钱？讲清价格构成、开通条件、材料清单与各平台差异，附认证与标记清除的先后顺序，帮企业选对方案少花冤枉钱。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-enterprise-caller-name-auth-price.jpg"
 heroDescription: "企业来电名片与号码认证多少钱？绿标开通条件与价格构成配图：手机来电标记申诉示意图"
