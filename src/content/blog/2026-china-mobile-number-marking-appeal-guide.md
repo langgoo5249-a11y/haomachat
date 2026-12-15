@@ -1,8 +1,8 @@
 ---
 title: "中国移动号码被标记怎么申诉？10086渠道与材料全解"
-description: "中国移动手机号被标骚扰、推销怎么申诉解除？区分运营商网络拦截与第三方数据标注，给出10086、移动APP、营业厅渠道与材料清单，周期以审核为准。"
+description: "中国移动手机号被标骚扰、推销怎么申诉？区分数据标注与移动高频骚扰防护拦截，给出10086、移动APP、营业厅申诉路径、材料清单与防复标建议，官方渠道免费。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-15
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-china-mobile-number-marking-appeal.jpg"
 heroDescription: "中国移动号码被标记怎么申诉？10086渠道与材料全解配图：手机来电标记申诉示意图"
