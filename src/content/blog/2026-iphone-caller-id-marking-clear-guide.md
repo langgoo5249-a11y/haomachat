@@ -1,8 +1,8 @@
 ---
 title: "苹果手机来电显示骚扰电话怎么取消？iPhone号码标记来源排查与申诉全攻略"
-description: "iPhone来电显示骚扰电话怎么取消？苹果手机没有系统级标记库，标签只来自三个来源：来电识别App、运营商网络识别、商务来电识别。本文教你三步定位标记来源，到腾讯号码公众平台yun.m.qq.com申诉，48小时复测清除效果，企业还可用Apple Business Connect让iPhone显示公司名。"
+description: "iPhone来电显示骚扰电话怎么取消？苹果手机没有系统级标记库，标签只来自三个来源：来电识别App、运营商网络识别、商务来电识别。本文教你三步定位标记来源，到腾讯号码公众平台yun.m.qq.com申诉，48小时复测清除效果，企业还可用Apple Business Connect让iPhone显。"
 pubDate: 2026-09-14
-updatedDate: 2026-09-14
+updatedDate: 2026-12-16
 author: "langood"
 heroImage: "/images/blog-hero-iphone-marking-clear.jpg"
 heroDescription: "苹果手机来电显示骚扰电话怎么取消：iPhone标记三来源定位法、腾讯号码公众平台申诉流程、48小时复测与企业商务来电识别方案。"
