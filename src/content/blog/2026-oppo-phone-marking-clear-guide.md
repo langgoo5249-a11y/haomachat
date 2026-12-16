@@ -1,8 +1,8 @@
 ---
 title: "OPPO手机来电标记怎么取消？骚扰电话标注关闭与申诉清除指南"
-description: "OPPO手机来电显示骚扰、推销标记怎么取消？分清ColorOS拦截规则与号码数据标注两层，给出查来源、调拦截、向数据平台免费申诉的完整步骤，周期以平台审核为准。"
+description: "OPPO手机来电显示骚扰、推销标记怎么取消？分清ColorOS拦截规则与号码数据标注两层，给出查来源、调拦截、向数据平台免费申诉的完整步骤，周期以平台审核为准。建议先免费自查标记平台与标签类型，再准备材料申诉清除；查询免费，清除按次收费，周期以平台审核为准，并做好防复标管理。"
 pubDate: 2026-12-10
-updatedDate: 2026-12-10
+updatedDate: 2026-12-16
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-oppo-phone-marking-clear.jpg"
 heroDescription: "OPPO手机来电标记怎么取消？骚扰电话标注关闭与申诉清除指南配图：手机来电标记申诉示意图"
