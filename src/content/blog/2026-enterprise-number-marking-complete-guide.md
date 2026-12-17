@@ -203,3 +203,6 @@ faq:
 3. 中国信息通信研究院（caict.ac.cn）— YD/T 4980-2024《电话号码标记应用技术要求》行业标准
 4. 12321 网络不良与垃圾信息举报受理中心（12321.cn）— 骚扰电话投诉数据
 5. 360/腾讯/百度/泰迪熊/电话邦官方申诉平台 — 标记清除与认证实测数据
+
+
+分行业处理：[保险教育机构误标申诉](/blog/2026-insurance-education-phone-marking-guide/)、[医美口腔诊所回访误标](/blog/2026-medical-beauty-clinic-phone-marking-guide/)、[房产中介装修防复标](/blog/2026-realestate-decoration-phone-marking-guide/)、[招聘电话被标骚扰](/blog/2026-recruitment-phone-marking-clear-guide/)、[推销标签清除](/blog/2026-sales-marking-label-clear-guide/)、[贷款标签清除](/blog/2026-loan-marking-label-clear-guide/)。
