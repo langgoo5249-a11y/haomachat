@@ -60,7 +60,7 @@ faq:
 | 三网直连模式 | **98%-99.99%** | 实时 | 金融风控、短信通道、外呼系统 |
 | 第三方数据库导入 | **90%-95%** | 数天至数周 | 一般查询、来电显示参考 |
 
-三网直连模式直接对接运营商HLR（归属位置寄存器），能实时获取携号转网后的最新运营商信息。头部服务商如[阿里云号码认证服务](https://help.aliyun.com/zh/pnvs/product-overview/what-is-the-number-certification-services)的数据命中率可达99.99%。
+三网直连模式直接对接运营商HLR（归属位置寄存器），能实时获取携号转网后的最新运营商信息。头部服务商如[阿里云号码认证服务](https://help.aliyun.com/zh/pnvs/product-overview/what-is-the-number-certification-services?userCode=scu7uv5a)的数据命中率可达99.99%。
 
 第三方数据库则是批量导入号段分配表，更新周期动辄数月。工信部发布最新号段分配数据后，第三方同步滞后导致大量号码归属地查不准。
 
