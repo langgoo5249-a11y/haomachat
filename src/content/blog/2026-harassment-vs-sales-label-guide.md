@@ -181,3 +181,5 @@ faq:
 1. [工业和信息化部《关于推进综合整治骚扰电话专项行动的工作方案》](https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2020/art_b22d64db866c4636aea4835414d198e3.html)
 2. [中国新闻网《工信部：未经用户同意营销来电即为骚扰 依法处罚》](https://www.chinanews.com.cn/m/gn/2018/08-24/8608910.shtml)
 3. [12321 网络不良与垃圾信息举报受理中心](https://www.12321.cn/)
+
+查陌生来电或自己号码标记，先看[诈骗电话号码查询与号码反查指南](/blog/2026-scam-harassment-number-query-guide/)分清查谁，查询免费，清除按次收费。
