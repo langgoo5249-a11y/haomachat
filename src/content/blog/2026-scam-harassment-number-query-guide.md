@@ -2,7 +2,7 @@
 title: "诈骗电话号码查询、骚扰电话号码查询与号码反查：免费查陌生来电和自己号码标记"
 description: "诈骗电话号码查询、骚扰电话号码查询、号码反查怎么做？先分清查陌生来电还是查自己号码被标记：查询免费，清除标记按次收费，不承诺包清，周期以平台审核为准。处理前先免费查询号码被哪些平台标记，再对症申诉；查询免费，清除按次收费，不承诺包清，最终结果以各平台审核为准。"
 pubDate: 2026-12-15
-updatedDate: 2026-12-18
+updatedDate: 2026-12-19
 author: "号码通查编辑部"
 heroImage: "/images/blog-hero-scam-harassment-number-query.jpg"
 heroDescription: "诈骗电话号码查询与号码反查配图：手机来电号码标记查询示意图"
@@ -81,4 +81,4 @@ faq:
 - **清除标记都免费？** 查询免费；清除服务按次收费，官方渠道自行申诉不收费。任何承诺包清、加急、内部渠道的都要警惕。
 - **标记清了马上生效？** 各平台数据同步需要时间，周期以平台审核为准，清除后用另一台手机拨测复查。
 
-相关阅读：[号码标记自查](/tools/marking-check/) · [号码标记清除](/tools/marking-clear/) · [如何查询号码被标记](/guide/how-to-check-marking/) · [号码归属地查询](/tools/attribution/)
+相关阅读：[陌生号码查询](/blog/2026-unknown-number-lookup-guide/) · [号码标记自查](/tools/marking-check/) · [号码标记清除](/tools/marking-clear/) · [如何查询号码被标记](/guide/how-to-check-marking/) · [号码归属地查询](/tools/attribution/)
