@@ -11,7 +11,7 @@ const breadcrumbs = [
   { name: '号码归属地查询', url: '/tools/attribution' },
 ];
 
-const pageUpdated = '2026-09-28';
+const pageUpdated = '2026-12-20';
 
 const toolWebAppSchema = {
   '@context': 'https://schema.org',
@@ -57,6 +57,10 @@ const faqs = [
     q: '查询结果准确吗？数据来自哪里？',
     a: '归属地数据来自 360 手机号码归属地接口，依据工信部分配的号段判断，准确率约 99%，覆盖全国 31 个省级行政区。个别新放号段可能存在短暂滞后，最终以运营商官方信息为准。',
   },
+  {
+    q: '归属地查询能看出号码是不是骚扰标记吗？',
+    a: '不能。归属地只说明号码注册的省份、城市和运营商，不显示骚扰、推销等标记。陌生来电要判断风险，先查归属地，再做号码标记查询；如果是自己的号码被误标，再走号码标记清除，查询免费、清除按次收费、不承诺包清。',
+  },
 ];
 
 const faqSchema = {
@@ -83,11 +87,11 @@ const facts = [
 // 场景卡矩阵: 每卡对应一个可搜索的长尾场景
 const scenarios = [
   { title: '陌生来电查归属地', desc: '查陌生号码的省份、城市与运营商', href: '/tools/attribution/' },
-  { title: '归属地正常却被标记骚扰', desc: '归属地查完发现是骚扰号，转号码标记自查', href: '/tools/marking-check/' },
+  { title: '归属地正常却被标记骚扰', desc: '归属地查完再做号码标记查询，判断骚扰/推销标记', href: '/tools/marking-check/' },
   { title: '携号转网后归属地是否变化', desc: '转网只换运营商，归属地不变，运营商字段可能滞后', href: '/blog/2026-phone-attribution-accuracy-after-mnp/' },
   { title: '企业客户号码核验', desc: '核验法人号码是否实名登记，走三要素核验', href: '/tools/legal-number-verify/' },
   { title: '归属地查询 API 对比', desc: '开发选型：各家归属地接口的能力与差异', href: '/compare/lookup-apis/' },
-  { title: '查到误标记要清除', desc: '号码被错误标记后如何发起申诉清除', href: '/tools/marking-clear/' },
+  { title: '查到误标记要清除', desc: '自己的号码被误标后，做号码标记清除申诉', href: '/tools/marking-clear/' },
 ];
 
 const comparisonRows = [
@@ -112,14 +116,14 @@ const howToSchema = {
 };
 ---
 <BaseLayout
-  title="手机号归属地查询免费版（2026）：3秒查运营商/城市/号段（含携号转网）| 号码通查"
-  description="免费手机号归属地查询：输入11位号码3秒查出省份、城市、运营商、号段，支持携号转网后归属地更新查询。无需注册、不限次数，手机号与带区号固话均可查，数据来自360号码归属地接口，覆盖全国31个省级行政区，本站不存储查询号码，陌生来电一查便知。查询免费，清除标记按次收费，不承诺包清，周期以平台审核为。"
+  title="手机号归属地查询：免费查城市、运营商和号段 | 号码通查"
+  description="免费手机号归属地查询：输入11位手机号或带区号固话，查省份、城市、运营商与号段，含携号转网说明，无需注册、不限次数，本站不存储号码。陌生来电先查归属地，再做号码标记查询判断是否骚扰或推销标记。覆盖全国31个省级行政区，数据来自360号码归属地接口，陌生号码一查便知。"
   schema={[faqSchema, howToSchema, toolWebAppSchema]}
   breadcrumbs={breadcrumbs}
 >
   <h1 class="text-3xl font-bold text-slate-800 mb-3">号码归属地查询</h1>
   <p class="text-slate-600 mb-6 leading-relaxed">
-    免费查询手机号码或固定电话的归属地信息,包括归属省份、城市、运营商、号段等。数据来自360手机号码归属地接口,覆盖全国移动/联通/电信手机号及主要城市固话。输入号码即可查询,无需注册,不限次数。
+    免费查询手机号码或固定电话的归属地信息,包括归属省份、城市、运营商、号段等。数据来自360手机号码归属地接口,覆盖全国移动/联通/电信手机号及主要城市固话。输入号码即可查询,无需注册,不限次数。陌生来电只查归属地还不够判断风险，可再做<a href="/tools/marking-check/" class="text-brand-600 hover:underline">号码标记查询</a>；自己的号码被误标骚扰或推销，可走<a href="/tools/marking-clear/" class="text-brand-600 hover:underline">号码标记清除</a>（查询免费，清除按次收费）。
   </p>
 
   <!-- 可核验数据 -->
@@ -204,7 +208,7 @@ const howToSchema = {
   />
 
   <p class="text-sm text-slate-500 mb-4">
-    <a href="/tools/marking-check" class="text-brand-600 hover:underline">需要查询号码是否被标记? → 号码标记自查</a>
+    <a href="/tools/marking-check" class="text-brand-600 hover:underline">需要查询号码是否被标记? → 号码标记查询</a>
   </p>
 
   <!-- 交互脚本: 最小化 JS, 仅用于工具交互, 不影响静态内容可读性 -->
@@ -264,7 +268,7 @@ const howToSchema = {
   <nav class="mt-6 pt-6 border-t border-slate-200">
     <h2 class="text-lg font-bold text-slate-800 mb-3">相关工具与指南</h2>
     <div class="flex flex-wrap gap-2">
-      <a href="/tools/marking-check/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">号码标记自查</a>
+      <a href="/tools/marking-check/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">号码标记查询</a>
       <a href="/tools/marking-clear/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">号码标记清除</a>
       <a href="/tools/sim-cards/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">手机卡选号</a>
       <a href="/guide/sim-card-guide/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">手机卡指南</a>
