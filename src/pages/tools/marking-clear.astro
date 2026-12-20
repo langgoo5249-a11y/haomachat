@@ -25,7 +25,7 @@ const breadcrumbs = [
   { name: '号码标记清除', url: '/tools/marking-clear' },
 ];
 
-const pageUpdated = '2026-12-15';
+const pageUpdated = '2026-12-20';
 
 const toolWebAppSchema = {
   '@context': 'https://schema.org',
@@ -127,6 +127,10 @@ const faqs = [
     q: '清除后怎么确认已经清干净了？',
     a: '两个动作。一是回到号码标记自查页面重新查询,确认各平台的标记已经消失;二是用另一台手机拨打自己的号码,看来电界面是否还显示"骚扰""推销"等标签。两个结果都正常,才算清除彻底。',
   },
+  {
+    q: '号码标记清除后怎么防复标？清加认证有用吗？',
+    a: '清除解决当前标记，号码认证（来电显示企业名称与绿标）解决接听信任，两者组合适合企业总机、400客服号和外呼号：先做号码标记查询确认标记平台，完成号码标记清除后办理认证，并控制外呼频次、定期复查。认证不能保证永不被标，是否复标仍取决于用户标记与平台审核。',
+  },
 ];
 
 const faqSchema = {
@@ -173,15 +177,15 @@ const comparisonRows = [
 ];
 ---
 <BaseLayout
-  title="号码标记清除：手机/座机误标记申诉教程（查询免费，清除按次收费）| 号码通查"
-  description="手机号或座机被误标骚扰、推销、诈骗？号码通查聚合中国信通院码号服务推进组与Truecaller官方清除入口，提供分平台分步申诉教程与材料清单，查询免费、清除按次收费、不承诺包清，申诉周期以平台审核为准，不存储号码。诈骗类标记需走96110反诈申诉。申诉前请先自查标记来源。"
+  title="号码标记清除：被误标骚扰/推销怎么解除（查询免费）| 号码通查"
+  description="手机或座机被误标骚扰、推销电话？先免费做号码标记查询确认标记平台，再按360、腾讯、百度等六大平台与信通院入口申诉清除。查询免费、清除按次收费、不承诺包清，周期以平台审核为准；诈骗标记走96110。本站不存储号码，申诉前备好机主信息，清除后复查确认。"
   schema={[howToSchema, faqSchema, toolWebAppSchema, serviceSchema]}
   breadcrumbs={breadcrumbs}
 >
   <!-- AI 摘要: 前150字结论前置 -->
   <h1 class="text-3xl font-bold text-slate-800 mb-3">号码标记清除 — 手机号 / 座机号均可处理</h1>
   <p class="text-slate-600 mb-6 leading-relaxed">
-    号码标记清除是指解除手机号码或座机(固话)号码被各平台误标记为骚扰电话、推销电话的过程。本站提供标记清除服务入口,<strong>手机号码与座机号码均支持</strong>;同时聚合中国信息通信研究院码号服务推进组(opene164.org.cn,跨平台申诉入口)与Truecaller官方清除入口。多渠道配合,可逐个平台申诉处理误标记。<strong>查询免费，清除标记按次收费</strong>，不承诺包清，申诉周期以平台审核为准。<strong>注:诈骗类标记不在清除范围内,诈骗标记属于违法号码标记,无法通过申诉清除。</strong>
+    号码标记清除是指解除手机号码或座机(固话)号码被各平台误标记为骚扰电话、推销电话的过程。本站提供标记清除服务入口,<strong>手机号码与座机号码均支持</strong>;同时聚合中国信息通信研究院码号服务推进组(opene164.org.cn,跨平台申诉入口)与Truecaller官方清除入口。多渠道配合,可逐个平台申诉处理误标记。<strong>查询免费，清除标记按次收费</strong>，不承诺包清，申诉周期以平台审核为准。<strong>注:诈骗类标记不在清除范围内,诈骗标记属于违法号码标记,无法通过申诉清除。</strong>不确定被哪些平台标记，先做<a href="/tools/marking-check/" class="text-brand-600 hover:underline">号码标记查询</a>；企业号码清除后可结合<a href="/tools/number-auth/" class="text-brand-600 hover:underline">号码认证绿标</a>降低复标与拒接。
   </p>
 
   <!-- 核心清除入口 -->
@@ -332,7 +336,7 @@ const comparisonRows = [
       <li><strong>多渠道配合更彻底:</strong>标记清除服务、信通院、Truecaller三个渠道配合使用,可覆盖国内与国际标记,清除更彻底。</li>
       <li><strong>审核周期以平台审核为准:</strong>各平台审核周期不一，通常需数个工作日,Truecaller 24-48小时移除。</li>
       <li><strong>号码回收可能继承标记:</strong>号码回收再发放后可能继承前机主的标记,新办的号也可能被误标,需清除。</li>
-      <li><strong>清除后建议复查:</strong>清除完成后,可前往<a href="/tools/marking-check">号码标记自查</a>页面复查确认标记已清除。</li>
+      <li><strong>清除后建议复查:</strong>清除完成后,可前往<a href="/tools/marking-check">号码标记查询</a>页面复查确认标记已清除。</li>
     </ul>
   </section>
 
@@ -354,7 +358,7 @@ const comparisonRows = [
       </li>
     </ol>
     <blockquote>
-      提示:若不确定号码被哪些平台标记,可先前往<a href="/tools/marking-check">号码标记自查</a>页面查询标记情况,再有针对性地清除。
+      提示:若不确定号码被哪些平台标记,可先前往<a href="/tools/marking-check">号码标记查询</a>页面查询标记情况,再有针对性地清除。
     </blockquote>
   </section>
 
@@ -377,9 +381,9 @@ const comparisonRows = [
   <nav class="mt-6 pt-6 border-t border-slate-200">
     <h2 class="text-lg font-bold text-slate-800 mb-3">相关工具与指南</h2>
     <div class="flex flex-wrap gap-2">
-      <a href="/tools/marking-check/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">号码标记自查</a>
+      <a href="/tools/marking-check/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">号码标记查询</a>
       <a href="/tools/number-auth/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">号码认证</a>
-      <a href="/tools/attribution/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">归属地查询</a>
+      <a href="/tools/attribution/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">手机号归属地查询</a>
       <a href="/guide/how-to-clear-marking/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">标记清除指南</a>
       <a href="/guide/landline-marking-clear/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">座机标记清除</a>
       <a href="/blog/2026-number-marking-appeal-rejected-solutions/" class="text-sm px-3 py-1.5 rounded-lg bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">申诉被驳回怎么办</a>
