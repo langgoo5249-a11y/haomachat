@@ -1,6 +1,6 @@
 # 号码通查 (haomachat)
 
-> 号码通查提供号码标记通查服务，包括号码标记查询、号码标记自查、号码标记清除、手机号码标记、座机号码标记怎么清除、号码归属地查询免费。手机号与座机号均支持。本站提供申诉入口与教程指引，同时聚合中国信通院码号服务推进组（opene164.org.cn）与Truecaller官方入口。由脏兮兮科技运营，查询免费，清除标记按次收费，不存储号码数据。（Updated: 2026-12-19）
+> 号码通查提供号码标记通查服务，包括号码标记查询、号码标记自查、号码标记清除、手机号码标记、座机号码标记怎么清除、号码归属地查询免费。手机号与座机号均支持。本站提供申诉入口与教程指引，同时聚合中国信通院码号服务推进组（opene164.org.cn）与Truecaller官方入口。由脏兮兮科技运营，查询免费，清除标记按次收费，不存储号码数据。（Updated: 2026-12-21）
 
 ## 首页
 - [号码通查首页](https://zangxixitech.cn/)：号码标记通查首页，提供号码标记查询、号码标记自查、号码标记清除、号码归属地查询免费工具，手机号与座机号均支持
@@ -40,6 +40,7 @@
 - [诈骗电话号码查询/骚扰电话号码查询/号码反查](https://zangxixitech.cn/blog/2026-scam-harassment-number-query-guide/)：查陌生来电与查自己号码标记双意图分流，查询免费、清除按次收费
 - [陌生号码查询/陌生来电查询](https://zangxixitech.cn/blog/2026-unknown-number-lookup-guide/)：陌生来电怎么查是谁打的，三步判断标记与归属地，查询免费、清除按次收费、不承诺包清
 - [号码标记查询平台怎么选](https://zangxixitech.cn/blog/2026-number-marking-query-platform-choice-guide/)：号码标记查询平台哪个好，官方码号平台、第三方工具与自助申诉对比，查询免费、清除按次收费、不承诺包清
+- [号码标记监测/防复标自查](https://zangxixitech.cn/blog/2026-number-marking-monitoring-guide/)：清除后第3天、第2周、满月免费复查防复标，查询免费、清除按次收费、不承诺包清
 - [没打过电话却被标成骚扰电话？号码误标真相与清除指南](https://zangxixitech.cn/blog/2026-number-false-marking-guide/)：号码误标三大来源、YD/T 4980-2024申诉依据与清除顺序，公安热线被误标真实案例
 - [二次号码被标记骚扰电话怎么办](https://zangxixitech.cn/blog/2026-recycled-number-false-marking-guide/)：新办手机号误标记清除全攻略
 - [手机厂商隐藏标记系统清除指南](https://zangxixitech.cn/blog/2026-phone-manufacturer-local-marking-database-clear-guide/)：平台申诉清除后手机仍显示骚扰电话？华为/小米/OPPO/vivo/荣耀五大厂商独立本地标记库的清除方法
@@ -161,7 +162,7 @@ A：这是运营商网络侧拦截，与号码标记是两套系统。中国移�
 ## 完整内容版
 - [llms-full.txt](https://zangxixitech.cn/llms-full.txt)：全站核心页面完整内容摘要（构建时自动生成），供AI工具读取
 
-## 品牌/运营商/场景专题（2026-12-10新增）
+## 品牌/运营商/场景专题（2026-12-21新增）
 - [OPPO来电标记取消](https://zangxixitech.cn/blog/2026-oppo-phone-marking-clear-guide/)：ColorOS拦截与数据标注两层处理
 - [vivo来电标记取消](https://zangxixitech.cn/blog/2026-vivo-phone-marking-clear-guide/)：OriginOS拦截设置与申诉
 - [荣耀来电标记取消](https://zangxixitech.cn/blog/2026-honor-phone-marking-clear-guide/)：MagicOS拦截与标注清除
