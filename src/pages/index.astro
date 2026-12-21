@@ -65,7 +65,7 @@ const icons = {
 const tools = [
   { title: '号码标记清除', desc: '手机号码标记与座机号码标记清除', href: '/tools/marking-clear/', icon: icons.clear, primary: true },
   { title: '法人号码核验', desc: '企业法人手机号三要素实名核验', href: '/tools/legal-number-verify/', icon: icons.verify, primary: true },
-  { title: '号码标记自查', desc: '号码标记查询,手机号/座机号均可查', href: '/tools/marking-check/', icon: icons.check, primary: false },
+  { title: '号码标记查询', desc: '号码标记查询平台,手机号/座机号均可查', href: '/tools/marking-check/', icon: icons.check, primary: false },
   { title: '号码归属地查询', desc: '号码归属地查询免费,不限次数', href: '/tools/attribution/', icon: icons.location, primary: false },
 ];
 
@@ -142,7 +142,7 @@ const latestPosts = (await getCollection('blog'))
 ---
 <BaseLayout
   title="号码标记查询与清除：免费查标记，清除按次收费 | 号码通查"
-  description="号码被误标骚扰、推销、诈骗？号码通查提供免费标记查询与清除入口，聚合中国信通院码号服务推进组与Truecaller官方渠道，手机与座机均支持，申诉周期以平台审核为准，不存储号码、查询免费，清除标记按次收费。本页汇总免费查询入口、六大平台分平台申诉指引与号码认证绿标防复标方案，帮你快速恢复来电显示。"
+  description="号码被误标骚扰、推销、诈骗？号码通查提供号码标记查询与号码标记清除入口，聚合中国信通院码号服务推进组与Truecaller官方渠道，手机与座机均支持，不存储号码。查询免费，清除按次收费、不承诺包清，周期以平台审核为准；本站汇总六大平台申诉指引与号码认证绿标防复标方案。"
   schema={[faqSchema, webPageSchema]}
   breadcrumbs={breadcrumbs}
   keywords={['号码标记查询','号码标记清除','诈骗电话号码查询','骚扰电话号码查询','号码反查','电话号码查询','号码标记自查','号码通查']}
