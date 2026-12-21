@@ -238,6 +238,13 @@
 
 # 旧/guides/* 路径救援 (2026-12-15: 必应主力页404, 权重泄漏)
  /guides/phone-number-marking-check /tools/marking-check/ 301
+# 裸目录索引404补301(2026-12-21)
+/guides /tools/marking-check/ 301
+/guides/ /tools/marking-check/ 301
+/guide /guide/what-is-number-marking/ 301
+/guide/ /guide/what-is-number-marking/ 301
+/tools /tools/marking-check/ 301
+/tools/ /tools/marking-check/ 301
 /guides/phone-number-marking-check/ /tools/marking-check/ 301
 /guides/phone-number-marking-clear /tools/marking-clear/ 301
 /guides/phone-number-marking-clear/ /tools/marking-clear/ 301
