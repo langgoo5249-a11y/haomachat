@@ -99,8 +99,8 @@ const orgSchema = {
     width: 1200,
     height: 630,
   },
-  description: '免费电话号码服务工具站,提供号码归属地查询、号码标记自查与清除指引、号码认证知识科普、手机卡选号比价。',
-  knowsAbout: ['电话号码标记', '号码认证', '号码归属地查询', '号码标记清除', '法人号码核验', '手机卡选号', '400号码标记', '座机标记清除', '95/96号码标记'],
+  description: '免费电话号码服务工具站,提供号码标记查询、号码标记清除与手机号归属地查询指引、号码认证知识科普、手机卡选号比价。',
+  knowsAbout: ['号码标记查询', '电话号码标记', '号码认证', '号码归属地查询', '号码标记清除', '法人号码核验', '手机卡选号', '400号码标记', '座机标记清除', '95/96号码标记'],
   // sameAs 语义是"同一实体的其他主页", 只放真实拥有的账号。
   // 政府机构官网(miit/12321/caict等)不属于本实体, 放入会干扰 AI 实体消歧;
   // 这些权威源改为在文章正文中以引用链接出现(已完成)。
@@ -130,7 +130,7 @@ const websiteSchema = {
   url: site,
   name: '号码通查',
   alternateName: 'haomachat',
-  description: '号码标记通查服务,包括号码标记查询、号码标记自查、号码标记清除、手机号码标记、座机号码标记怎么清除、号码归属地查询免费',
+  description: '号码标记通查服务,包括号码标记查询、号码标记清除、手机号码标记、座机号码标记怎么清除、号码归属地查询免费',
   inLanguage: 'zh-CN',
   publisher: { '@id': `${site}/#organization` },
 };
@@ -145,7 +145,7 @@ const appSchema = {
   operatingSystem: 'Web',
   url: site,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'CNY' },
-  description: '免费号码归属地查询、号码标记自查与清除指引工具',
+  description: '免费号码标记查询、号码标记清除与手机号归属地查询工具',
   publisher: { '@id': `${site}/#organization` },
 };
 
