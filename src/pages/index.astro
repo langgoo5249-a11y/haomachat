@@ -65,7 +65,7 @@ const icons = {
 const tools = [
   { title: '号码标记清除', desc: '手机号码标记与座机号码标记清除', href: '/tools/marking-clear/', icon: icons.clear, primary: true },
   { title: '法人号码核验', desc: '企业法人手机号三要素实名核验', href: '/tools/legal-number-verify/', icon: icons.verify, primary: true },
-  { title: '号码标记查询', desc: '号码标记查询平台,手机号/座机号均可查', href: '/tools/marking-check/', icon: icons.check, primary: false },
+  { title: '号码标记查询', desc: '号码标记查询平台：手机号/座机号免费查被标记', href: '/tools/marking-check/', icon: icons.check, primary: false },
   { title: '号码归属地查询', desc: '号码归属地查询免费,不限次数', href: '/tools/attribution/', icon: icons.location, primary: false },
 ];
 
@@ -154,7 +154,7 @@ const latestPosts = (await getCollection('blog'))
         号码标记通查 - 号码标记查询与号码标记清除
       </h1>
       <p class="text-lg text-slate-600 leading-relaxed mb-6 max-w-3xl mx-auto">
-        号码通查提供<strong>号码标记通查</strong>服务,包括<strong>号码标记查询</strong>、<strong>号码标记自查</strong>、<strong>号码标记清除</strong>和<strong>号码归属地查询免费</strong>工具。手机号码标记与座机号码标记均支持,聚合中国信通院码号服务推进组与Truecaller官方入口。座机号码标记怎么清除？本站提供分平台图文教程与官方申诉入口导航。
+        号码通查提供<strong>号码标记通查</strong>服务,包括<a href="/tools/marking-check/" class="text-brand-600 hover:underline"><strong>号码标记查询平台</strong></a>免费查询、<strong>号码标记清除</strong>和<strong>号码归属地查询免费</strong>工具。手机号码标记与座机号码标记均支持,聚合中国信通院码号服务推进组与Truecaller官方入口。座机号码标记怎么清除？本站提供分平台图文教程与官方申诉入口导航。
       </p>
       <div class="flex justify-center mb-3">
         <a href={serviceUrl} target="_blank" rel="noopener" class="px-10 py-3.5 bg-brand-600 text-white text-lg rounded-lg font-medium hover:bg-brand-700 transition-colors shadow-sm whitespace-nowrap">免费查询标记</a>
