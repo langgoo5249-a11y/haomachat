@@ -1,9 +1,9 @@
 # 号码通查 (haomachat)
 
-> 号码通查提供号码标记通查服务，包括号码标记查询、号码标记自查、号码标记清除、手机号码标记、座机号码标记怎么清除、号码归属地查询免费。手机号与座机号均支持。本站提供申诉入口与教程指引，同时聚合中国信通院码号服务推进组（opene164.org.cn）与Truecaller官方入口。由脏兮兮科技运营，查询免费，清除标记按次收费，不存储号码数据。（Updated: 2026-12-21）
+> 号码通查提供号码标记通查服务，包括号码标记查询、号码标记查询平台、号码标记清除、手机号码标记、座机号码标记怎么清除、号码归属地查询免费。手机号与座机号均支持。本站提供申诉入口与教程指引，同时聚合中国信通院码号服务推进组（opene164.org.cn）与Truecaller官方入口。由脏兮兮科技运营，查询免费，清除标记按次收费，不存储号码数据。（Updated: 2026-12-23）
 
 ## 首页
-- [号码通查首页](https://zangxixitech.cn/)：号码标记通查首页，提供号码标记查询、号码标记自查、号码标记清除、号码归属地查询免费工具，手机号与座机号均支持
+- [号码通查首页](https://zangxixitech.cn/)：号码标记通查首页，提供号码标记查询、号码标记查询平台、号码标记清除、号码归属地查询免费工具，手机号与座机号均支持
 
 ## 工具
 - [号码标记清除](https://zangxixitech.cn/tools/marking-clear/)：手机号码标记与座机号码标记清除，申诉指引+信通院+Truecaller三渠道
@@ -14,7 +14,7 @@
 
 ## 指南
 - [号码标记是什么](https://zangxixitech.cn/guide/what-is-number-marking/)：手机号码标记的来源、机制与显示规则
-- [如何查询号码被标记](https://zangxixitech.cn/guide/how-to-check-marking/)：号码标记自查全平台查询指南（手机号与座机号）
+- [如何查询号码被标记](https://zangxixitech.cn/guide/how-to-check-marking/)：号码标记查询全平台查询指南（手机号与座机号）
 - [如何清除号码标记](https://zangxixitech.cn/guide/how-to-clear-marking/)：号码标记清除分渠道申诉教程与材料清单，附30秒决策矩阵按场景直达清除路径（自查/清除服务/信通院/恶意标记/驳回补救/企业认证）
 - [座机号码标记怎么清除](https://zangxixitech.cn/guide/landline-marking-clear/)：座机号码标记怎么清除专题，各平台座机标记清除方法与企业批量清除方案
 - [号码认证是什么](https://zangxixitech.cn/guide/what-is-number-auth/)：一键登录与本机号码校验原理
