@@ -12,7 +12,7 @@ const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   datePublished: '2026-07-06',
-  dateModified: '2026-12-20',
+  dateModified: '2026-12-23',
   inLanguage: 'zh-CN',
   mainEntity: [
     {
@@ -115,7 +115,7 @@ const howToSchema = {
   name: '清除号码标记',
   description: '通过标记清除服务、中国信通院码号服务推进组及Truecaller,清除手机号被误标记的骚扰、推销等标签。诈骗类标记不在清除范围。',
   datePublished: '2026-07-06',
-  dateModified: '2026-12-20',
+  dateModified: '2026-12-23',
   step: [
     { '@type': 'HowToStep', position: 1, name: '查询确认标记', text: '先通过信通院opene164查询确认号码在哪些平台被标记' },
     { '@type': 'HowToStep', position: 2, name: '信通院提交清除申诉', text: '联通手机号优先通过opene164.org.cn提交清除申诉' },
@@ -131,7 +131,7 @@ const articleSchema = {
   headline: '如何清除号码标记？清除教程与材料清单',
   description: '号码标记清除分渠道教程:先免费做号码标记查询确认平台,再经清除服务、信通院与Truecaller申诉,查询免费、清除按次收费、不承诺包清,含材料清单与时效说明',
   datePublished: '2026-07-06',
-  dateModified: '2026-12-20',
+  dateModified: '2026-12-23',
   author: { '@type': 'Organization', name: '号码通查', url: 'https://zangxixitech.cn' },
   publisher: {
     '@type': 'Organization',
@@ -148,7 +148,7 @@ const articleSchema = {
 ---
 <BaseLayout
   title="号码标记清除入口：误标骚扰/推销申诉材料、周期与收费 | 号码通查"
-  description="号码被误标骚扰、推销电话怎么清除？先到号码标记查询平台免费确认标记平台，再走号码标记清除入口申诉：查询免费、清除按次收费、不承诺包清，官方平台申诉免费。支持手机号与座机号，附申诉材料清单、周期与分平台入口，周期以平台审核为准。"
+  description="号码被误标骚扰、推销电话怎么清除？先到号码标记查询平台免费确认标记平台，再走号码标记清除入口申诉：查询免费、清除按次收费、不承诺包清，官方平台申诉免费。支持手机号与座机号，附申诉材料清单、周期与分平台入口，周期以平台审核为准，诈骗标记走96110、不在清除范围。"
   schema={[articleSchema, faqSchema, howToSchema]}
   breadcrumbs={breadcrumbs}
 >
