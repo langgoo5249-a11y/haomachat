@@ -64,4 +64,4 @@ faq:
 - **查不到标记就是全平台干净？** 不同平台数据不同步，要六大平台都查，单查一个会漏。
 - **监测要花钱买服务？** 自己按节奏免费查询就能做，查询免费；需要花钱的只有清除这一步，按次收费。
 
-相关阅读：[号码标记查询](/tools/marking-check/) · [号码标记清除](/tools/marking-clear/) · [清除后复标原因](/blog/2026-phone-marking-recurrence-after-clearance/) · [号码标记查询平台怎么选](/blog/2026-number-marking-query-platform-choice-guide/)
+相关阅读：[陌生号码查询](/blog/2026-unknown-number-lookup-guide/) · [号码标记查询](/tools/marking-check/) · [号码标记清除](/tools/marking-clear/) · [清除后复标原因](/blog/2026-phone-marking-recurrence-after-clearance/) · [号码标记查询平台怎么选](/blog/2026-number-marking-query-platform-choice-guide/)
