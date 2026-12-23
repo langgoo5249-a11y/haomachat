@@ -71,4 +71,4 @@ faq:
 - **在一家清掉就全网干净**：各家数据互不相通，清完逐家复查，缓存同步也需要时间。
 - **查询要收费才准**：查询免费是行业常态，收费点在清除协助、批量导出与企业认证；先免费查清来源再决定花不花钱。
 
-相关阅读：[号码标记查询平台](/tools/marking-check/) · [号码标记清除](/tools/marking-clear/) · [号码标记平台对比](/blog/2026-number-marking-platform-comparison/) · [诈骗/骚扰电话号码查询与号码反查](/blog/2026-scam-harassment-number-query-guide/)
+相关阅读：[陌生号码查询](/blog/2026-unknown-number-lookup-guide/) · [号码标记查询平台](/tools/marking-check/) · [号码标记清除](/tools/marking-clear/) · [号码标记平台对比](/blog/2026-number-marking-platform-comparison/) · [诈骗/骚扰电话号码查询与号码反查](/blog/2026-scam-harassment-number-query-guide/)
