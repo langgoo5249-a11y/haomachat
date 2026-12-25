@@ -164,7 +164,7 @@ faq:
 
 ## 相关阅读
 
-- [号码标记自查工具](/tools/marking-check/) — 先查清自己在哪些平台被标
+- [号码标记查询](/tools/marking-check/) — 先查清自己在哪些平台被标
 - [号码标记清除完整流程](/guide/how-to-clear-marking/) — 分渠道申诉步骤
 - [号码误标了怎么解除？](/blog/2026-number-false-marking-guide/) — 误标场景通用处理
 - [高频外呼号码被标记怎么办](/blog/2026-high-frequency-outbound-number-marking-solution/) — 电销团队防标方案

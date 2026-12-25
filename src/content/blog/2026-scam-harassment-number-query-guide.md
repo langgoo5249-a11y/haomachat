@@ -60,7 +60,7 @@ faq:
 
 ## 查自己号码：被标记了怎么办？
 
-1. **先免费自查**：用上方入口或[号码标记自查](/tools/marking-check/)确认被哪些平台标了什么标签，截图保存。
+1. **先免费自查**：用上方入口或[号码标记查询](/tools/marking-check/)确认被哪些平台标了什么标签，截图保存。
 2. **误标清除**：骚扰、推销等误标记可通过[号码标记清除](/tools/marking-clear/)处理，清除按次收费；也可按分平台教程走官方渠道自行申诉。
 3. **诈骗标记特殊**：被标成「诈骗」的号码不在普通清除范围内，需走96110反诈申诉与运营商核实，详见[被标成诈骗电话怎么办](/blog/2026-scam-marking-removal-guide/)。
 4. **防复标**：规范外呼频次与时段，企业号码考虑来电名片认证，定期自查。
@@ -81,4 +81,4 @@ faq:
 - **清除标记都免费？** 查询免费；清除服务按次收费，官方渠道自行申诉不收费。任何承诺包清、加急、内部渠道的都要警惕。
 - **标记清了马上生效？** 各平台数据同步需要时间，周期以平台审核为准，清除后用另一台手机拨测复查。
 
-相关阅读：[陌生号码查询](/blog/2026-unknown-number-lookup-guide/) · [号码标记自查](/tools/marking-check/) · [号码标记清除](/tools/marking-clear/) · [如何查询号码被标记](/guide/how-to-check-marking/) · [号码归属地查询](/tools/attribution/)
+相关阅读：[陌生号码查询](/blog/2026-unknown-number-lookup-guide/) · [号码标记查询](/tools/marking-check/) · [号码标记清除](/tools/marking-clear/) · [如何查询号码被标记](/guide/how-to-check-marking/) · [号码归属地查询](/tools/attribution/)
