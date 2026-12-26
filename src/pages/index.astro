@@ -24,7 +24,7 @@ const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: '号码被标记骚扰电话怎么办？免费查询与申诉指引 | 号码通查',
-  description: '号码被误标骚扰、推销、诈骗？号码通查提供免费标记查询与清除入口,聚合中国信通院与Truecaller官方渠道,手机与座机均支持,申诉周期以平台审核为准,不存储号码、查询免费。',
+  description: '号码被误标骚扰、推销、诈骗？号码通查提供号码标记查询与号码标记清除入口,查询免费,聚合中国信通院与Truecaller官方渠道,手机与座机均支持,申诉周期以平台审核为准,不存储号码、查询免费。',
   url: 'https://zangxixitech.cn/',
   inLanguage: 'zh-CN',
   keywords: '号码被标记骚扰电话怎么办,号码标记清除,号码标记查询免费,手机号被标记怎么解除,座机号被标记清除,号码认证,法人号码核验,170/171号码标记',
@@ -141,7 +141,7 @@ const latestPosts = (await getCollection('blog'))
   .slice(0, 6);
 ---
 <BaseLayout
-  title="号码标记查询与清除：免费查标记，清除按次收费 | 号码通查"
+  title="号码标记查询、号码标记清除：免费查标记，清除按次收费 | 号码通查"
   description="号码被误标骚扰、推销、诈骗？号码通查提供号码标记查询与号码标记清除入口，聚合中国信通院码号服务推进组与Truecaller官方渠道，手机与座机均支持，不存储号码。查询免费，清除按次收费、不承诺包清，周期以平台审核为准；本站汇总六大平台申诉指引与号码认证绿标防复标方案。"
   schema={[faqSchema, webPageSchema]}
   breadcrumbs={breadcrumbs}
