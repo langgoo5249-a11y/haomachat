@@ -40,8 +40,8 @@ export async function GET(context) {
     },
     {
       url: `${site}/tools/marking-check/`,
-      title: '号码标记自查工具',
-      content: `号码标记自查工具,输入手机号或座机号一键检测多个主流平台的标记状态。支持检测的平台: 360手机卫士、腾讯手机管家、百度号码认证、泰迪熊移动、电话邦、Truecaller。座机号码查询时必须带区号(如010-xxxxxxxx)。`,
+      title: '号码标记查询平台',
+      content: `号码标记查询平台,免费查询手机号或座机号被哪些平台标记,汇总360、腾讯手机管家、百度、华为、泰迪熊、电话邦六大平台标记来源。支持检测的平台: 360手机卫士、腾讯手机管家、百度号码认证、泰迪熊移动、电话邦、Truecaller。座机号码查询时必须带区号(如010-xxxxxxxx)。`,
     },
     {
       url: `${site}/tools/attribution/`,
