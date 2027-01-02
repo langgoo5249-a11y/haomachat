@@ -146,7 +146,7 @@ const pageLastmod = {
   '/en/guides/': '2026-09-20',
   '/tools/attribution/': '2026-12-23',
   '/tools/legal-number-verify/': '2026-12-25',
-  '/tools/marking-check/': '2026-12-30',
+  '/tools/marking-check/': '2027-01-02',
   '/tools/marking-clear/': '2026-12-31',
   '/tools/registration-card/': '2026-12-25',
   '/tools/sim-cards/': '2026-12-25',
